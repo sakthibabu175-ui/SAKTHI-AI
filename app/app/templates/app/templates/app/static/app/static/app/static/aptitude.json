@@ -1,0 +1,450 @@
+[
+  {
+    "id": 1,
+    "category": "Quantitative",
+    "level": "Beginner",
+    "question": "What is 25% of 240?",
+    "options": [
+      "40",
+      "50",
+      "60",
+      "80"
+    ],
+    "answer": 2,
+    "explanation": "25% = 1/4; 240 \u00f7 4 = 60."
+  },
+  {
+    "id": 2,
+    "category": "Quantitative",
+    "level": "Beginner",
+    "question": "A product costs \u20b9800. A 10% discount gives what price?",
+    "options": [
+      "\u20b9700",
+      "\u20b9720",
+      "\u20b9740",
+      "\u20b9760"
+    ],
+    "answer": 1,
+    "explanation": "10% of 800 = 80; 800 \u2212 80 = \u20b9720."
+  },
+  {
+    "id": 3,
+    "category": "Quantitative",
+    "level": "Beginner",
+    "question": "Find the average of 12, 18 and 24.",
+    "options": [
+      "16",
+      "18",
+      "20",
+      "22"
+    ],
+    "answer": 1,
+    "explanation": "Average = (12+18+24)/3 = 54/3 = 18."
+  },
+  {
+    "id": 4,
+    "category": "Quantitative",
+    "level": "Beginner",
+    "question": "Simplify the ratio 36:48.",
+    "options": [
+      "2:3",
+      "3:4",
+      "4:5",
+      "6:7"
+    ],
+    "answer": 1,
+    "explanation": "Divide both terms by 12: 3:4."
+  },
+  {
+    "id": 5,
+    "category": "Quantitative",
+    "level": "Beginner",
+    "question": "A car travels 150 km in 3 hours. Find its speed.",
+    "options": [
+      "40 km/h",
+      "45 km/h",
+      "50 km/h",
+      "60 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Speed = distance/time = 150/3 = 50 km/h."
+  },
+  {
+    "id": 6,
+    "category": "Quantitative",
+    "level": "Beginner",
+    "question": "Find the simple interest on \u20b92,000 at 5% per year for 2 years.",
+    "options": [
+      "\u20b9100",
+      "\u20b9150",
+      "\u20b9200",
+      "\u20b9250"
+    ],
+    "answer": 2,
+    "explanation": "SI = P\u00d7R\u00d7T/100 = 2000\u00d75\u00d72/100 = \u20b9200."
+  },
+  {
+    "id": 7,
+    "category": "Quantitative",
+    "level": "Intermediate",
+    "question": "If 5 workers finish a job in 12 days, how many days will 10 workers take at the same rate?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Work is constant: 5\u00d712 = 10\u00d7d, so d=6."
+  },
+  {
+    "id": 8,
+    "category": "Quantitative",
+    "level": "Intermediate",
+    "question": "A number increases from 80 to 100. Find percentage increase.",
+    "options": [
+      "20%",
+      "25%",
+      "30%",
+      "40%"
+    ],
+    "answer": 1,
+    "explanation": "Increase = 20; percentage = 20/80\u00d7100 = 25%."
+  },
+  {
+    "id": 9,
+    "category": "Quantitative",
+    "level": "Intermediate",
+    "question": "A train 120 m long crosses a pole in 6 seconds. Find speed.",
+    "options": [
+      "60 km/h",
+      "72 km/h",
+      "80 km/h",
+      "90 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Speed = 120/6 = 20 m/s = 72 km/h."
+  },
+  {
+    "id": 10,
+    "category": "Quantitative",
+    "level": "Intermediate",
+    "question": "An item bought for \u20b9500 is sold for \u20b9600. Profit percentage?",
+    "options": [
+      "10%",
+      "15%",
+      "20%",
+      "25%"
+    ],
+    "answer": 2,
+    "explanation": "Profit=100; profit%=100/500\u00d7100=20%."
+  },
+  {
+    "id": 11,
+    "category": "Quantitative",
+    "level": "Advanced",
+    "question": "A and B can complete work in 10 and 15 days. Together they take?",
+    "options": [
+      "5 days",
+      "6 days",
+      "7.5 days",
+      "12 days"
+    ],
+    "answer": 1,
+    "explanation": "Combined rate=1/10+1/15=1/6 job/day; time=6 days."
+  },
+  {
+    "id": 12,
+    "category": "Quantitative",
+    "level": "Advanced",
+    "question": "A sum doubles in 8 years at simple interest. Rate per annum?",
+    "options": [
+      "10%",
+      "12.5%",
+      "15%",
+      "20%"
+    ],
+    "answer": 1,
+    "explanation": "Interest equals principal: R=100/8=12.5%."
+  },
+  {
+    "id": 13,
+    "category": "Logical Reasoning",
+    "level": "Beginner",
+    "question": "Complete the series: 2, 4, 6, 8, __.",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Add 2 each time; next is 10."
+  },
+  {
+    "id": 14,
+    "category": "Logical Reasoning",
+    "level": "Beginner",
+    "question": "Which is the odd one out?",
+    "options": [
+      "Apple",
+      "Mango",
+      "Carrot",
+      "Banana"
+    ],
+    "answer": 2,
+    "explanation": "Carrot is commonly classified as a vegetable; others are fruits."
+  },
+  {
+    "id": 15,
+    "category": "Logical Reasoning",
+    "level": "Beginner",
+    "question": "If CAT is coded as DBU (each letter +1), DOG is?",
+    "options": [
+      "EPH",
+      "EOG",
+      "DPH",
+      "FPH"
+    ],
+    "answer": 0,
+    "explanation": "D\u2192E, O\u2192P, G\u2192H."
+  },
+  {
+    "id": 16,
+    "category": "Logical Reasoning",
+    "level": "Beginner",
+    "question": "Ravi faces north, turns right, then right again. Which direction?",
+    "options": [
+      "East",
+      "West",
+      "South",
+      "North"
+    ],
+    "answer": 2,
+    "explanation": "North \u2192 East \u2192 South."
+  },
+  {
+    "id": 17,
+    "category": "Logical Reasoning",
+    "level": "Intermediate",
+    "question": "Find the next number: 3, 6, 12, 24, __.",
+    "options": [
+      "30",
+      "36",
+      "42",
+      "48"
+    ],
+    "answer": 3,
+    "explanation": "Each term is multiplied by 2."
+  },
+  {
+    "id": 18,
+    "category": "Logical Reasoning",
+    "level": "Intermediate",
+    "question": "All roses are flowers. Some flowers fade quickly. Which must be true?",
+    "options": [
+      "All roses fade",
+      "Some roses fade",
+      "All roses are flowers",
+      "No flowers are roses"
+    ],
+    "answer": 2,
+    "explanation": "Only the first statement is guaranteed."
+  },
+  {
+    "id": 19,
+    "category": "Logical Reasoning",
+    "level": "Intermediate",
+    "question": "If today is Tuesday, what day will it be after 45 days?",
+    "options": [
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "answer": 1,
+    "explanation": "45 mod 7 = 3; Tuesday + 3 = Friday."
+  },
+  {
+    "id": 20,
+    "category": "Logical Reasoning",
+    "level": "Advanced",
+    "question": "Find the missing term: 1, 4, 9, 16, 25, __.",
+    "options": [
+      "30",
+      "32",
+      "36",
+      "49"
+    ],
+    "answer": 2,
+    "explanation": "Squares: 1\u00b2,2\u00b2,3\u00b2,4\u00b2,5\u00b2; next 6\u00b2=36."
+  },
+  {
+    "id": 21,
+    "category": "Logical Reasoning",
+    "level": "Advanced",
+    "question": "A is taller than B. C is taller than A. D is shorter than B. Who is tallest?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "C>A>B>D, so C is tallest."
+  },
+  {
+    "id": 22,
+    "category": "Logical Reasoning",
+    "level": "Advanced",
+    "question": "If 1 January is Monday in a non-leap year, 1 February is?",
+    "options": [
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "answer": 2,
+    "explanation": "January has 31 days; 31 mod 7=3; Monday +3=Thursday."
+  },
+  {
+    "id": 23,
+    "category": "Verbal Ability",
+    "level": "Beginner",
+    "question": "Choose the synonym of \u201crapid\u201d.",
+    "options": [
+      "Slow",
+      "Quick",
+      "Weak",
+      "Late"
+    ],
+    "answer": 1,
+    "explanation": "Rapid means fast or quick."
+  },
+  {
+    "id": 24,
+    "category": "Verbal Ability",
+    "level": "Beginner",
+    "question": "Choose the antonym of \u201cancient\u201d.",
+    "options": [
+      "Old",
+      "Historic",
+      "Modern",
+      "Former"
+    ],
+    "answer": 2,
+    "explanation": "Modern is the opposite of ancient."
+  },
+  {
+    "id": 25,
+    "category": "Verbal Ability",
+    "level": "Beginner",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "She go to college.",
+      "She goes to college.",
+      "She going college.",
+      "She gone college."
+    ],
+    "answer": 1,
+    "explanation": "Third-person singular simple present uses goes."
+  },
+  {
+    "id": 26,
+    "category": "Verbal Ability",
+    "level": "Beginner",
+    "question": "Fill in: She is good __ mathematics.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "for"
+    ],
+    "answer": 1,
+    "explanation": "The standard phrase is \u201cgood at\u201d."
+  },
+  {
+    "id": 27,
+    "category": "Verbal Ability",
+    "level": "Intermediate",
+    "question": "Choose the correctly spelled word.",
+    "options": [
+      "Accomodation",
+      "Accommodation",
+      "Acommodation",
+      "Accommadation"
+    ],
+    "answer": 1,
+    "explanation": "Accommodation has double c and double m."
+  },
+  {
+    "id": 28,
+    "category": "Verbal Ability",
+    "level": "Intermediate",
+    "question": "Identify the passive voice: \u201cThe team completed the task.\u201d",
+    "options": [
+      "The task completed the team.",
+      "The task was completed by the team.",
+      "The team was completed.",
+      "The task is completing."
+    ],
+    "answer": 1,
+    "explanation": "Object becomes subject: was completed by the team."
+  },
+  {
+    "id": 29,
+    "category": "Verbal Ability",
+    "level": "Intermediate",
+    "question": "Choose the best connector: \u201cIt was raining, __ we continued playing.\u201d",
+    "options": [
+      "because",
+      "although",
+      "yet",
+      "therefore"
+    ],
+    "answer": 2,
+    "explanation": "Yet expresses contrast between rain and continuing."
+  },
+  {
+    "id": 30,
+    "category": "Verbal Ability",
+    "level": "Advanced",
+    "question": "Choose the closest meaning of \u201cmeticulous\u201d.",
+    "options": [
+      "Careless",
+      "Very careful",
+      "Impatient",
+      "Confused"
+    ],
+    "answer": 1,
+    "explanation": "Meticulous means showing great attention to detail."
+  },
+  {
+    "id": 31,
+    "category": "Verbal Ability",
+    "level": "Advanced",
+    "question": "Choose the grammatically correct option.",
+    "options": [
+      "Neither of the answers are correct.",
+      "Neither of the answers is correct.",
+      "Neither answers is correct.",
+      "Neither answer are correct."
+    ],
+    "answer": 1,
+    "explanation": "Neither is singular in formal agreement; use is."
+  },
+  {
+    "id": 32,
+    "category": "Verbal Ability",
+    "level": "Advanced",
+    "question": "\u201cA blessing in disguise\u201d means:",
+    "options": [
+      "A visible gift",
+      "A problem that turns out beneficial",
+      "An unexpected loss",
+      "A false promise"
+    ],
+    "answer": 1,
+    "explanation": "An apparently bad situation that has a good result."
+  }
+]
