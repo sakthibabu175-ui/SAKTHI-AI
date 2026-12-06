@@ -1,116 +1,13 @@
-const lessons = [
-  {
-    subject: "Python",
-    topic: "Python Basics",
-    content: "Learn variables, data types, input and output, conditions and loops.",
-    example: 'name = input("Enter your name:")\nprint("Hello", name)'
-  },
-  {
-    subject: "SQL",
-    topic: "SQL Basics",
-    content: "Learn SELECT, WHERE, ORDER BY, GROUP BY and JOIN.",
-    example: "SELECT * FROM students;"
-  },
-  {
-    subject: "Java",
-    topic: "Java Basics",
-    content: "Learn variables, data types, conditions, loops and methods.",
-    example: 'public class Main {\n public static void main(String[] args) {\n  System.out.println("Hello World");\n }\n}'
-  }
-];
-
-const codingQuestions = [
-  { title: "Print Hello World", topic: "Basics", difficulty: "Beginner", description: "Write a program to print Hello World." },
-  { title: "Even or Odd", topic: "Conditions", difficulty: "Beginner", description: "Check whether a number is even or odd." },
-  { title: "Reverse a String", topic: "Strings", difficulty: "Intermediate", description: "Reverse a given string." },
-  { title: "Find Largest Number", topic: "Arrays", difficulty: "Beginner", description: "Find the largest number in an array." }
-];
-
-const aptitudeQuestions = [
-  { question: "What is 25% of 200?", options: ["25", "40", "50", "75"], answer: "50", category: "Quantitative", difficulty: "Beginner" },
-  { question: "Find the next number: 2, 4, 8, 16, ?", options: ["20", "24", "32", "36"], answer: "32", category: "Logical Reasoning", difficulty: "Beginner" },
-  { question: "Choose the synonym of Happy.", options: ["Sad", "Joyful", "Angry", "Tired"], answer: "Joyful", category: "Verbal Ability", difficulty: "Beginner" },
-  { question: "A train travels 60 km in 1 hour. How far in 3 hours?", options: ["120 km", "150 km", "180 km", "200 km"], answer: "180 km", category: "Quantitative", difficulty: "Beginner" },
-  { question: "Which is different?", options: ["Apple", "Mango", "Carrot", "Banana"], answer: "Carrot", category: "Logical Reasoning", difficulty: "Beginner" }
-];
-
-const $ = (selector) => document.querySelector(selector);
-
-function renderLessons() {
-  const container = $("#lessons");
-  if (!container) return;
-  container.innerHTML = `<h2>Interview Lessons</h2>` + lessons.map(item => `
-    <article class="lesson-card">
-      <h3>${item.subject}: ${item.topic}</h3>
-      <p>${item.content}</p>
-      <pre>${item.example}</pre>
-    </article>
-  `).join("");
-}
-
-function renderCoding() {
-  const container = $("#coding");
-  if (!container) return;
-  container.innerHTML = `<h2>Coding Practice</h2>` + codingQuestions.map((q, i) => `
-    <article class="lesson-card">
-      <h3>${i + 1}. ${q.title}</h3>
-      <p>${q.description}</p>
-      <p>${q.topic} · ${q.difficulty}</p>
-      <label><input type="checkbox" class="coding-done" data-index="${i}"> Mark completed</label>
-    </article>
-  `).join("");
-}
-
-function renderAptitude() {
-  const container = $("#aptitude");
-  if (!container) return;
-  container.innerHTML = `
-    <h2>Aptitude Practice</h2>
-    <div id="quiz"></div>
-    <button id="start-quiz">Start test</button>
-  `;
-  $("#start-quiz").addEventListener("click", startQuiz);
-}
-
-function startQuiz() {
-  const quiz = $("#quiz");
-  let score = 0;
-  quiz.innerHTML = aptitudeQuestions.map((q, i) => `
-    <article class="lesson-card">
-      <h3>${i + 1}. ${q.question}</h3>
-      ${q.options.map(option => `
-        <label style="display:block;margin:8px">
-          <input type="radio" name="question-${i}" value="${option}"> ${option}
-        </label>
-      `).join("")}
-    </article>
-  `).join("") + `<button id="submit-quiz">Submit test</button><p id="quiz-result"></p>`;
-
-  $("#submit-quiz").addEventListener("click", () => {
-    score = aptitudeQuestions.reduce((total, q, i) => {
-      const selected = document.querySelector(`input[name="question-${i}"]:checked`);
-      return total + (selected && selected.value === q.answer ? 1 : 0);
-    }, 0);
-    $("#quiz-result").textContent = `Your score: ${score}/${aptitudeQuestions.length}`;
-    localStorage.setItem("sakthiLastScore", `${score}/${aptitudeQuestions.length}`);
-  });
-}
-
-function showProgress() {
-  const container = $("#progress");
-  if (!container) return;
-  const completed = document.querySelectorAll(".coding-done:checked").length;
-  const score = localStorage.getItem("sakthiLastScore") || "No test taken yet";
-  container.innerHTML = `<h2>My Progress</h2><p>Coding activities completed: ${completed}</p><p>Last aptitude score: ${score}</p>`;
-}
-
-document.addEventListener("change", event => {
-  if (event.target.matches(".coding-done")) showProgress();
-});
-
-document.addEventListener("DOMContentLoaded", () => {
-  renderLessons();
-  renderCoding();
-  renderAptitude();
-  showProgress();
-});
+const $=id=>document.getElementById(id);let coding=[],lessons=[],quiz=[],timer=null,remaining=900;
+async function get(url,opts){let r=await fetch(url,opts);if(!r.ok)throw Error((await r.json()).detail||r.statusText);return r.json()}
+async function init(){const [s,l,c,p]=await Promise.all([get('/api/summary'),get('/api/lessons'),get('/api/coding'),get('/api/progress')]);$('stat-lessons').textContent=s.lessons;$('stat-coding').textContent=s.coding;$('stat-aptitude').textContent=s.aptitude;$('stat-done').textContent=s.completed;lessons=l.lessons;coding=c.questions;populateSubjects(l.subjects);populateTopics(c.topics);renderLessons();renderCoding();renderProgress(p);}
+function populateSubjects(a){a.forEach(x=>$('subject-filter').add(new Option(x,x)))}function populateTopics(a){a.forEach(x=>$('topic-filter').add(new Option(x,x)))}
+function renderLessons(){let sub=$('subject-filter').value,term=$('lesson-search').value.toLowerCase(),data=lessons.filter(x=>(sub==='All'||x.subject===sub)&&(`${x.title} ${x.description}`).toLowerCase().includes(term));$('lesson-count').textContent=data.length+' LESSONS';$('lesson-grid').innerHTML=data.map(x=>`<article class="lesson-card"><span class="tag">${x.subject}</span><h3>${x.title}</h3><p>${x.description}</p><details><summary>Open lesson & example</summary><pre>${esc(x.example)}</pre><div class="output"><b>Expected output</b><br>${esc(x.output)}</div><p><b>How to study:</b> ${x.line_by_line}</p><p><b>Interview check:</b> Explain the definition, when to use it, one advantage and one limitation.</p></details></article>`).join('')||'<p>No matching lessons.</p>'}
+function renderCoding(){let topic=$('topic-filter').value,term=$('coding-search').value.toLowerCase(),data=coding.filter(x=>(topic==='All'||x.topic===topic)&&(`${x.title} ${x.topic}`).toLowerCase().includes(term));$('coding-count').textContent=data.length+' PROBLEMS';$('coding-list').innerHTML=data.map(x=>`<article class="problem"><span class="num">${x.id}</span><div class="problem-info"><b>${esc(x.title)}</b><small>${esc(x.topic)}</small></div><a href="${x.url}" target="_blank" rel="noopener">Practice ↗</a><button class="done-btn" data-id="${x.id}">Mark done</button></article>`).join('')||'<p>No problems found.</p>';document.querySelectorAll('.done-btn').forEach(b=>b.onclick=async()=>{await get(`/api/coding/${b.dataset.id}/complete`,{method:'POST'});b.textContent='✓ Saved';b.classList.add('done');$('stat-done').textContent=Number($('stat-done').textContent)+1;});}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('subject-filter').onchange=renderLessons;$('lesson-search').oninput=renderLessons;$('topic-filter').onchange=renderCoding;$('coding-search').oninput=renderCoding;
+$('start-quiz').onclick=async()=>{clearInterval(timer);let category=$('apt-category').value,level=$('apt-level').value,limit=+$('apt-limit').value;let data=await get(`/api/aptitude?category=${encodeURIComponent(category)}&level=${encodeURIComponent(level)}&limit=${limit}`);quiz=data.questions;remaining=900;renderQuiz(category,level);timer=setInterval(()=>{remaining--;let el=$('timer');if(el)el.textContent=`${Math.floor(remaining/60)}:${String(remaining%60).padStart(2,'0')}`;if(remaining<=0){clearInterval(timer);submitQuiz(category,level)}},1000)};
+function renderQuiz(category,level){$('quiz-area').innerHTML=quiz.map((q,i)=>`<div class="quiz-question"><small>QUESTION ${i+1} · ${q.category} · ${q.level}</small><h3>${esc(q.question)}</h3>${q.options.map((o,j)=>`<label class="option"><input type="radio" name="q${q.id}" value="${j}"> ${esc(o)}</label>`).join('')}</div>`).join('')+`<div class="quiz-actions"><span class="timer" id="timer">15:00</span><button class="primary" id="submit-quiz">Submit answers →</button></div>`;$('submit-quiz').onclick=()=>submitQuiz(category,level)}
+async function submitQuiz(category,level){clearInterval(timer);let answers={};quiz.forEach(q=>{let x=document.querySelector(`input[name="q${q.id}"]:checked`);if(x)answers[q.id]=Number(x.value)});let result=await get('/api/aptitude/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({answers,category,level})});$('quiz-area').innerHTML=`<div class="result"><h2>${result.score}/${result.total} correct · ${result.percentage}%</h2><p>Review the explanations below and try again to improve.</p>${result.details.map(d=>`<p><b>${d.correct?'✓ Correct':'✗ Review'}:</b> ${esc(d.question)}<br><small>Answer: ${esc(d.correct_answer)} — ${esc(d.explanation)}</small></p>`).join('')}</div>`;let s=await get('/api/summary');$('stat-attempts')?.replaceChildren(document.createTextNode(s.attempts));let p=await get('/api/progress');renderProgress(p)}
+function renderProgress(p){$('progress-area').innerHTML=`<h3>${p.completed.length} activities completed</h3>${p.completed.length?'<ul>'+p.completed.map(x=>`<li>${esc(x.activity_name)} · ${esc(x.completed_at)}</li>`).join('')+'</ul>':'<p>Complete a coding problem to see it here. Your progress is stored in your local database.</p>'}<h3>Recent aptitude tests</h3>${p.attempts.length?'<ul>'+p.attempts.map(x=>`<li>${esc(x.topic)} — ${x.score}/${x.total} · ${esc(x.attempted_at)}</li>`).join('')+'</ul>':'<p>No tests attempted yet.</p>'}`}
+init().catch(e=>{console.error(e);document.querySelector('.main').insertAdjacentHTML('beforeend',`<p class="result">Could not load app data: ${esc(e.message)}</p>`) });
