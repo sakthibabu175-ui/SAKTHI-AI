@@ -1,0 +1,826 @@
+[
+  {
+    "subject": "Python",
+    "title": "Syntax, variables & data types",
+    "description": "Variables store values. Python infers types at runtime. Common types: int, float, str, bool.",
+    "example": "name = \"Sakthi\"\nage = 21\nscore = 92.5\nactive = True\nprint(name, age, score, active)",
+    "output": "Sakthi 21 92.5 True",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Python",
+    "title": "Operators & type conversion",
+    "description": "Arithmetic: + - * / // % **. Comparison returns bool. Convert with int(), float(), str().",
+    "example": "a = 17\nb = 5\nprint(a // b)\nprint(a % b)\nprint(int(\"25\") + 5)",
+    "output": "3\n2\n30",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Python",
+    "title": "Conditions & loops",
+    "description": "if/elif/else choose a branch. for iterates over a sequence; while repeats while a condition is true.",
+    "example": "for n in range(1, 4):\n    if n % 2 == 0:\n        print(n, \"even\")\n    else:\n        print(n, \"odd\")",
+    "output": "1 odd\n2 even\n3 odd",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Python",
+    "title": "Strings & common methods",
+    "description": "Strings are immutable sequences. Indexing starts at zero. Useful methods: lower, upper, strip, split, join.",
+    "example": "word = \"Placement Prep\"\nprint(word.lower())\nprint(word[0:9])\nprint(len(word))",
+    "output": "placement prep\nPlacement\n14",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Python",
+    "title": "Lists, tuples, sets & dictionaries",
+    "description": "Lists are mutable ordered collections; tuples are immutable; sets keep unique values; dictionaries map keys to values.",
+    "example": "marks = [80, 90, 85]\nstudent = {\"name\": \"Sakthi\", \"mark\": 90}\nprint(max(marks))\nprint(student[\"name\"])",
+    "output": "90\nSakthi",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Python",
+    "title": "Functions, scope & recursion",
+    "description": "Functions package reusable logic. Parameters receive inputs; return sends a result back. Recursion needs a base case.",
+    "example": "def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\nprint(factorial(5))",
+    "output": "120",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Python",
+    "title": "OOP: classes, objects & constructors",
+    "description": "A class is a blueprint; an object is an instance. __init__ initializes instance state; self refers to the current object.",
+    "example": "class Student:\n    def __init__(self, name):\n        self.name = name\n    def introduce(self):\n        print(\"I am\", self.name)\ns = Student(\"Sakthi\")\ns.introduce()",
+    "output": "I am Sakthi",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Python",
+    "title": "Inheritance, polymorphism & encapsulation",
+    "description": "Inheritance reuses a parent class. Polymorphism lets the same interface behave differently. Encapsulation groups data and methods.",
+    "example": "class Animal:\n    def speak(self):\n        print(\"Sound\")\nclass Dog(Animal):\n    def speak(self):\n        print(\"Bark\")\nDog().speak()",
+    "output": "Bark",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Python",
+    "title": "Exceptions, files & modules",
+    "description": "Use try/except to handle expected errors. with closes files safely. import reuses module functionality.",
+    "example": "try:\n    value = int(\"12\")\n    print(value)\nexcept ValueError:\n    print(\"Invalid\")",
+    "output": "12",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Python",
+    "title": "Comprehensions, iterators & generators",
+    "description": "Comprehensions create collections concisely. Iterators provide values one at a time; generators use yield for lazy evaluation.",
+    "example": "squares = [n*n for n in range(1, 4)]\nprint(squares)",
+    "output": "[1, 4, 9]",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Java",
+    "title": "Java syntax, JVM & main method",
+    "description": "Java source compiles to bytecode executed by the JVM. The main method is the program entry point.",
+    "example": "public class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Hello Java\");\n  }\n}",
+    "output": "Hello Java",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Java",
+    "title": "Data types, variables & operators",
+    "description": "Java is statically typed. Primitive types include int, double, char and boolean; String is a reference type.",
+    "example": "int age = 21;\ndouble cgpa = 8.4;\nSystem.out.println(age);",
+    "output": "21",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Java",
+    "title": "Conditions, loops & arrays",
+    "description": "Use if/switch for branching, for/while for repetition, and arrays for fixed-size same-type collections.",
+    "example": "int[] a = {2, 4, 6};\nfor (int x : a) System.out.println(x);",
+    "output": "2\n4\n6",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Java",
+    "title": "Methods, overloading & recursion",
+    "description": "Methods define reusable behavior. Overloading uses the same method name with different parameter lists.",
+    "example": "static int add(int a, int b) { return a + b; }\nSystem.out.println(add(4, 5));",
+    "output": "9",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Java",
+    "title": "OOP: inheritance, interfaces & polymorphism",
+    "description": "Classes define objects. Java supports single class inheritance and multiple interface implementation.",
+    "example": "interface Shape { double area(); }\nclass Square implements Shape { public double area(){ return 16; } }",
+    "output": "16.0",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Java",
+    "title": "Strings, collections & generics",
+    "description": "String is immutable. Collections include ArrayList, LinkedList, HashSet and HashMap. Generics provide type safety.",
+    "example": "ArrayList<String> names = new ArrayList<>();\nnames.add(\"Sakthi\");\nSystem.out.println(names.get(0));",
+    "output": "Sakthi",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Java",
+    "title": "Exceptions, threads & Java 8+",
+    "description": "Checked exceptions must be handled or declared. Threads enable concurrent work. Lambdas and streams support functional-style processing.",
+    "example": "List<Integer> nums = List.of(1,2,3);\nSystem.out.println(nums.stream().map(n -> n*2).toList());",
+    "output": "[2, 4, 6]",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "C",
+    "title": "C program structure & compilation",
+    "description": "C source is compiled to machine code. main is the entry point; printf displays formatted output.",
+    "example": "#include <stdio.h>\nint main(void) { printf(\"Hello C\\n\"); return 0; }",
+    "output": "Hello C",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "C",
+    "title": "Data types, variables & operators",
+    "description": "C uses declared types such as int, float, char. sizeof reports storage size.",
+    "example": "int age = 21;\nprintf(\"%d\", age);",
+    "output": "21",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "C",
+    "title": "Conditions, loops & arrays",
+    "description": "if/switch branch; for/while repeat; arrays store contiguous same-type elements.",
+    "example": "int a[] = {3, 5, 7};\nfor(int i=0;i<3;i++) printf(\"%d\\n\",a[i]);",
+    "output": "3\n5\n7",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "C",
+    "title": "Functions, pointers & memory",
+    "description": "Pointers store addresses. * dereferences a pointer; & obtains an address. Use malloc/free for dynamic memory.",
+    "example": "int x=10; int *p=&x; printf(\"%d\", *p);",
+    "output": "10",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "C",
+    "title": "Strings, structures & unions",
+    "description": "C strings are char arrays terminated by \\0. Structures group fields; unions share storage.",
+    "example": "struct Student { int id; };\nstruct Student s = {7};\nprintf(\"%d\", s.id);",
+    "output": "7",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "C",
+    "title": "Files, preprocessor & storage classes",
+    "description": "fopen/fclose manage files. #include and #define are preprocessor directives. static preserves local state.",
+    "example": "FILE *f = fopen(\"data.txt\", \"w\");\nif(f) { fputs(\"SAKTHI\", f); fclose(f); }",
+    "output": "Creates data.txt containing SAKTHI",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "C++",
+    "title": "C++ basics & STL",
+    "description": "C++ supports procedural and object-oriented styles. STL provides containers and algorithms.",
+    "example": "#include <iostream>\nusing namespace std;\nint main(){ cout << \"Hello C++\"; }",
+    "output": "Hello C++",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "C++",
+    "title": "References, pointers & memory",
+    "description": "References are aliases; pointers hold addresses. new/delete manage dynamic allocations.",
+    "example": "int x=8; int &r=x; r=12; cout << x;",
+    "output": "12",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "C++",
+    "title": "Classes, constructors & access control",
+    "description": "Classes combine state and behavior. public/private/protected control access. Constructors initialize objects.",
+    "example": "class Box { public: int size; Box():size(5){} };\nBox b; cout << b.size;",
+    "output": "5",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "C++",
+    "title": "Inheritance, virtual functions & polymorphism",
+    "description": "Derived classes extend base classes. Virtual functions support runtime dispatch.",
+    "example": "class A { public: virtual void show(){cout<<\"A\";} };",
+    "output": "Concept demonstration",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "C++",
+    "title": "STL containers & algorithms",
+    "description": "vector, map, set, queue and stack are common containers. sort, find and binary_search are algorithms.",
+    "example": "#include <vector>\n#include <algorithm>\nvector<int> a={3,1,2}; sort(a.begin(),a.end());",
+    "output": "a becomes {1,2,3}",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "SQL",
+    "title": "SELECT, WHERE, ORDER BY & LIMIT",
+    "description": "SELECT reads rows; WHERE filters; ORDER BY sorts; LIMIT restricts result count.",
+    "example": "SELECT name, marks\nFROM students\nWHERE marks >= 80\nORDER BY marks DESC;",
+    "output": "Returns students scoring at least 80, highest first",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "SQL",
+    "title": "Aggregate functions & GROUP BY",
+    "description": "COUNT, SUM, AVG, MIN and MAX summarize rows. GROUP BY creates groups; HAVING filters groups.",
+    "example": "SELECT department, AVG(salary)\nFROM employees\nGROUP BY department\nHAVING AVG(salary) > 30000;",
+    "output": "Average salary by qualifying department",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "SQL",
+    "title": "Joins",
+    "description": "INNER JOIN returns matching rows; LEFT JOIN retains all left rows; RIGHT JOIN retains right rows.",
+    "example": "SELECT s.name, d.dept_name\nFROM students s\nJOIN departments d ON s.dept_id=d.id;",
+    "output": "Student names with department names",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "SQL",
+    "title": "Subqueries, CTEs & set operators",
+    "description": "A subquery is nested SQL. A CTE names a query using WITH. UNION combines result sets and removes duplicates.",
+    "example": "WITH top_students AS (\n SELECT * FROM students WHERE marks > 90\n)\nSELECT * FROM top_students;",
+    "output": "Rows with marks above 90",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "SQL",
+    "title": "Keys, constraints & normalization",
+    "description": "Primary key uniquely identifies a row; foreign key links tables. Normalization reduces redundancy and update anomalies.",
+    "example": "CREATE TABLE students (id INT PRIMARY KEY, name VARCHAR(80) NOT NULL);",
+    "output": "Creates constrained students table",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "SQL",
+    "title": "Indexes, transactions & ACID",
+    "description": "Indexes speed reads with storage/write tradeoffs. Transactions use COMMIT/ROLLBACK. ACID: atomicity, consistency, isolation, durability.",
+    "example": "BEGIN;\nUPDATE accounts SET balance=balance-100 WHERE id=1;\nCOMMIT;",
+    "output": "Commits the transaction",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "DSA & Core CS",
+    "title": "Time and space complexity",
+    "description": "Big-O describes growth as input size grows. Common: O(1), O(log n), O(n), O(n log n), O(n²).",
+    "example": "for (int i=0; i<n; i++) { /* constant work */ }",
+    "output": "O(n)",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "DSA & Core CS",
+    "title": "Arrays, strings & hashing",
+    "description": "Arrays provide indexed access. Hash maps/sets provide average O(1) lookup and frequency counting.",
+    "example": "freq = {}\nfor x in [1,2,1]: freq[x] = freq.get(x,0)+1\nprint(freq)",
+    "output": "{1: 2, 2: 1}",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "DSA & Core CS",
+    "title": "Linked lists, stacks & queues",
+    "description": "Linked lists connect nodes. Stack is LIFO; queue is FIFO. Know operations and use cases.",
+    "example": "stack = []\nstack.append(10)\nstack.append(20)\nprint(stack.pop())",
+    "output": "20",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "DSA & Core CS",
+    "title": "Searching & sorting",
+    "description": "Linear search is O(n); binary search is O(log n) on sorted data. Merge sort is O(n log n).",
+    "example": "a=[1,3,5,7]\nprint(a.index(5))",
+    "output": "2",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "DSA & Core CS",
+    "title": "Trees, BST, heap & trie",
+    "description": "Trees are hierarchical. BST orders keys; heaps expose min/max efficiently; tries store prefix paths.",
+    "example": "import heapq\nh=[5,1,3]\nheapq.heapify(h)\nprint(heapq.heappop(h))",
+    "output": "1",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "DSA & Core CS",
+    "title": "Graphs: BFS, DFS & shortest path",
+    "description": "Graphs model vertices and edges. BFS explores by layers; DFS explores deeply. Dijkstra handles nonnegative weights.",
+    "example": "from collections import deque\ng={1:[2,3],2:[],3:[]}\nq=deque([1])\nprint(q.popleft())",
+    "output": "1",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "DSA & Core CS",
+    "title": "Greedy, backtracking & dynamic programming",
+    "description": "Greedy makes locally optimal choices. Backtracking explores choices. DP stores overlapping subproblem results.",
+    "example": "dp=[0,1]\nfor i in range(2,6): dp.append(dp[-1]+dp[-2])\nprint(dp[5])",
+    "output": "5",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Core Interview Subjects",
+    "title": "OOP interview concepts",
+    "description": "Prepare abstraction, encapsulation, inheritance, polymorphism, overloading, overriding and composition.",
+    "example": "class Account:\n    def __init__(self, balance): self.balance = balance\n    def deposit(self, amount): self.balance += amount",
+    "output": "Balance is updated through a method",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Core Interview Subjects",
+    "title": "DBMS fundamentals",
+    "description": "Study schemas, ER models, keys, normalization, indexing, transactions, isolation and SQL joins.",
+    "example": "Primary key: unique + not null\nForeign key: references another table",
+    "output": "Referential integrity is maintained",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Core Interview Subjects",
+    "title": "Operating systems",
+    "description": "Study process vs thread, scheduling, deadlocks, memory management, paging, virtual memory and synchronization.",
+    "example": "Process = running program\nThread = execution unit inside a process",
+    "output": "A process may contain multiple threads",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Core Interview Subjects",
+    "title": "Computer networks",
+    "description": "Study OSI/TCP-IP layers, IP, DNS, HTTP/HTTPS, TCP vs UDP, routing and common status codes.",
+    "example": "Browser -> DNS -> IP -> TCP/TLS -> HTTP request",
+    "output": "A simplified web request path",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Core Interview Subjects",
+    "title": "Software engineering & Git",
+    "description": "Understand SDLC, Agile, testing levels, debugging, Git commits, branches, merge and pull requests.",
+    "example": "git status\ngit add .\ngit commit -m \"Add feature\"",
+    "output": "Changes committed locally",
+    "line_by_line": "Read the example from top to bottom. Identify inputs, operations, conditions and the final print/return statement. Trace variable values after each statement."
+  },
+  {
+    "subject": "Python",
+    "title": "Functions, parameters and return",
+    "description": "Functions package reusable logic. Parameters receive inputs; return sends a result to the caller.",
+    "example": "def area(length, width):\n    return length * width\n\nprint(area(5, 3))",
+    "output": "15",
+    "line_by_line": "Trace the arguments into the parameters, evaluate the expression, then follow the returned value."
+  },
+  {
+    "subject": "Python",
+    "title": "Default and keyword arguments",
+    "description": "Default values are used when an argument is omitted. Keyword arguments make calls easier to read.",
+    "example": "def greet(name, message=\"Welcome\"):\n    print(message, name)\ngreet(\"Sakthi\")\ngreet(name=\"Anu\", message=\"Hello\")",
+    "output": "Welcome Sakthi\nHello Anu",
+    "line_by_line": "Compare the first call, which uses a default, with the second call, which names both arguments."
+  },
+  {
+    "subject": "Python",
+    "title": "Lists and list operations",
+    "description": "Lists are ordered, mutable collections. Append adds one item; pop removes and returns an item.",
+    "example": "scores = [70, 85, 90]\nscores.append(95)\nscores[0] = 75\nprint(scores)",
+    "output": "[75, 85, 90, 95]",
+    "line_by_line": "Track the list after append and after updating index zero."
+  },
+  {
+    "subject": "Python",
+    "title": "Tuples, sets and dictionaries",
+    "description": "Tuples are immutable sequences, sets hold unique values, and dictionaries map keys to values.",
+    "example": "point = (4, 7)\ntags = {\"sql\", \"python\", \"sql\"}\nstudent = {\"name\": \"Sakthi\", \"year\": 3}\nprint(point[0], len(tags), student[\"name\"])",
+    "output": "4 2 Sakthi",
+    "line_by_line": "Notice tuple indexing, duplicate removal in a set, and dictionary lookup by key."
+  },
+  {
+    "subject": "Python",
+    "title": "List comprehensions",
+    "description": "A list comprehension creates a list from an iterable with an optional condition.",
+    "example": "squares = [n*n for n in range(1, 5) if n % 2 == 0]\nprint(squares)",
+    "output": "[4, 16]",
+    "line_by_line": "Read the expression as: produce n squared for each n that passes the condition."
+  },
+  {
+    "subject": "Python",
+    "title": "Exception handling",
+    "description": "try/except handles expected runtime errors so the program can respond safely.",
+    "example": "try:\n    value = int(\"12x\")\nexcept ValueError:\n    print(\"Enter a valid integer\")",
+    "output": "Enter a valid integer",
+    "line_by_line": "The conversion raises ValueError, so execution moves to the matching except block."
+  },
+  {
+    "subject": "Python",
+    "title": "File handling",
+    "description": "Use with open(...) so files are closed automatically after reading or writing.",
+    "example": "with open(\"notes.txt\", \"w\") as file:\n    file.write(\"Placement prep\")\nwith open(\"notes.txt\") as file:\n    print(file.read())",
+    "output": "Placement prep",
+    "line_by_line": "The first context writes text; the second opens the same file and reads its contents."
+  },
+  {
+    "subject": "Python",
+    "title": "Modules, packages and pip",
+    "description": "A module is a Python file; packages group modules. pip installs third-party packages.",
+    "example": "import math\nprint(math.ceil(4.2))",
+    "output": "5",
+    "line_by_line": "Import the standard-library math module and call its ceiling function."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Arrays: traversal and indexing",
+    "description": "An array stores same-type values in contiguous indexed positions. Traversal visits each element once.",
+    "example": "values = [8, 3, 6]\nfor i, value in enumerate(values):\n    print(i, value)",
+    "output": "0 8\n1 3\n2 6",
+    "line_by_line": "Indexing starts at zero; enumerate provides both index and value."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Strings: frequency counting",
+    "description": "A frequency map counts how often each character occurs.",
+    "example": "text = \"banana\"\ncounts = {}\nfor ch in text:\n    counts[ch] = counts.get(ch, 0) + 1\nprint(counts[\"a\"])",
+    "output": "3",
+    "line_by_line": "Each character updates its dictionary count; get supplies zero for a new key."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Two pointers pattern",
+    "description": "Two pointers move through a sequence to reduce repeated comparisons, often from opposite ends.",
+    "example": "a = [1, 2, 4, 7, 11]\ntarget = 9\ni, j = 0, len(a)-1\nwhile i < j:\n    s = a[i] + a[j]\n    if s == target: break\n    if s < target: i += 1\n    else: j -= 1\nprint(a[i], a[j])",
+    "output": "2 7",
+    "line_by_line": "Because the array is sorted, move the left pointer up for a small sum and the right pointer down for a large sum."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Sliding window pattern",
+    "description": "A sliding window maintains a contiguous range while moving its boundaries efficiently.",
+    "example": "a = [2, 1, 5, 1, 3, 2]\nk = 3\nwindow = sum(a[:k])\nbest = window\nfor i in range(k, len(a)):\n    window += a[i] - a[i-k]\n    best = max(best, window)\nprint(best)",
+    "output": "9",
+    "line_by_line": "Add the entering element and subtract the element leaving the fixed-size window."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Prefix sums",
+    "description": "Prefix sums store cumulative totals so range sums can be answered with subtraction.",
+    "example": "a = [2, 4, 1, 3]\np = [0]\nfor x in a: p.append(p[-1] + x)\nprint(p[3] - p[1])",
+    "output": "5",
+    "line_by_line": "The sum from index left to right inclusive is prefix[right+1] minus prefix[left]."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Binary search",
+    "description": "Binary search finds a target in sorted data by repeatedly halving the search interval.",
+    "example": "a = [2, 4, 6, 8, 10]\nlo, hi, target = 0, 4, 8\nwhile lo <= hi:\n    mid = (lo + hi) // 2\n    if a[mid] == target: break\n    if a[mid] < target: lo = mid + 1\n    else: hi = mid - 1\nprint(mid)",
+    "output": "3",
+    "line_by_line": "The sorted property lets each comparison discard half of the remaining interval."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Sorting: merge sort",
+    "description": "Merge sort divides an array, sorts each half and merges the sorted halves. Its time complexity is O(n log n).",
+    "example": "def merge_sort(a):\n    if len(a) <= 1: return a\n    m = len(a)//2\n    left, right = merge_sort(a[:m]), merge_sort(a[m:])\n    out = []\n    while left and right:\n        out.append(left.pop(0) if left[0] <= right[0] else right.pop(0))\n    return out + left + right\nprint(merge_sort([4, 1, 3, 2]))",
+    "output": "[1, 2, 3, 4]",
+    "line_by_line": "Recursive calls sort both halves; the merge step combines them in order."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Recursion and base cases",
+    "description": "A recursive function calls itself on a smaller input and must have a base case to stop.",
+    "example": "def factorial(n):\n    if n <= 1: return 1\n    return n * factorial(n-1)\nprint(factorial(5))",
+    "output": "120",
+    "line_by_line": "Expand factorial(5) until the base case factorial(1), then multiply while returning."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Backtracking",
+    "description": "Backtracking explores a choice, recurses, then undoes the choice to explore alternatives.",
+    "example": "def generate(i, path):\n    if i == 3:\n        print(path); return\n    path.append(i)\n    generate(i+1, path)\n    path.pop()\ngenerate(1, [])",
+    "output": "[1, 2]",
+    "line_by_line": "Append makes a choice; pop restores the prior state after the recursive call."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Linked lists",
+    "description": "A linked list stores values in nodes connected by references; access by position requires traversal.",
+    "example": "class Node:\n    def __init__(self, value):\n        self.value, self.next = value, None\na = Node(10); a.next = Node(20)\nprint(a.value, a.next.value)",
+    "output": "10 20",
+    "line_by_line": "The next reference links one node to the following node."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Stacks and monotonic stacks",
+    "description": "A stack follows last-in, first-out. A monotonic stack maintains increasing or decreasing values for range queries.",
+    "example": "stack = []\nfor x in [3, 1, 4, 2]:\n    while stack and stack[-1] < x: stack.pop()\n    stack.append(x)\nprint(stack)",
+    "output": "[4, 2]",
+    "line_by_line": "Smaller top values are removed before the current value is pushed."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Queues and BFS",
+    "description": "A queue follows first-in, first-out. Breadth-first search explores a graph level by level.",
+    "example": "from collections import deque\nq = deque([\"A\"])\nwhile q:\n    node = q.popleft()\n    print(node)",
+    "output": "A",
+    "line_by_line": "popleft removes the oldest queued item; BFS enqueues discovered neighbours."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Hash maps and sets",
+    "description": "Hash maps provide average O(1) key lookup; sets are useful for membership and duplicate detection.",
+    "example": "values = [4, 2, 4, 1]\nseen = set()\nfor x in values: seen.add(x)\nprint(len(seen), 2 in seen)",
+    "output": "3 True",
+    "line_by_line": "Set insertion keeps only unique values and membership checks whether a key exists."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Trees and binary search trees",
+    "description": "A tree is hierarchical. In a binary search tree, left descendants are smaller and right descendants are larger.",
+    "example": "class Node:\n    def __init__(self, v): self.v, self.left, self.right = v, None, None\nr = Node(8); r.left = Node(3); r.right = Node(10)\nprint(r.left.v, r.v, r.right.v)",
+    "output": "3 8 10",
+    "line_by_line": "The root has at most two children; BST ordering guides search direction."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Tree traversals",
+    "description": "Preorder visits root-left-right; inorder visits left-root-right; postorder visits left-right-root.",
+    "example": "def inorder(n):\n    if n:\n        inorder(n.left); print(n.v); inorder(n.right)",
+    "output": "For a BST, inorder traversal prints keys in sorted order.",
+    "line_by_line": "The recursive order determines when the current node is processed."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Heaps and priority queues",
+    "description": "A heap exposes the minimum or maximum efficiently; Python heapq implements a min-heap.",
+    "example": "import heapq\nh = [7, 2, 5]\nheapq.heapify(h)\nprint(heapq.heappop(h))",
+    "output": "2",
+    "line_by_line": "heapify arranges the list as a heap; heappop removes the smallest element."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Graphs: adjacency lists",
+    "description": "A graph contains vertices and edges. An adjacency list stores each vertex and its neighbours.",
+    "example": "graph = {\"A\": [\"B\", \"C\"], \"B\": [\"A\"], \"C\": [\"A\"]}\nprint(graph[\"A\"])",
+    "output": "['B', 'C']",
+    "line_by_line": "Each dictionary key is a vertex and its list contains adjacent vertices."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Depth-first search",
+    "description": "DFS explores one path deeply before backtracking; it can be implemented recursively or with a stack.",
+    "example": "g = {1:[2,3], 2:[4], 3:[], 4:[]}\nseen=set()\ndef dfs(u):\n    if u in seen: return\n    seen.add(u)\n    for v in g[u]: dfs(v)\ndfs(1)\nprint(sorted(seen))",
+    "output": "[1, 2, 3, 4]",
+    "line_by_line": "The visited set prevents revisiting nodes and infinite loops in cyclic graphs."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Greedy algorithms",
+    "description": "A greedy algorithm makes the best local choice at each step; correctness requires a proof for the problem.",
+    "example": "coins = [10, 5, 1]\namount = 18\nused = []\nfor c in coins:\n    while amount >= c:\n        amount -= c; used.append(c)\nprint(used)",
+    "output": "[10, 5, 1, 1, 1]",
+    "line_by_line": "This coin system works with the largest available denomination first; greedy is not optimal for every coin system."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Dynamic programming: memoization",
+    "description": "Memoization caches recursive results so overlapping subproblems are not recomputed.",
+    "example": "from functools import lru_cache\n@lru_cache(None)\ndef fib(n):\n    if n < 2: return n\n    return fib(n-1) + fib(n-2)\nprint(fib(7))",
+    "output": "13",
+    "line_by_line": "The cache stores each computed Fibonacci value and reuses it."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Dynamic programming: tabulation",
+    "description": "Tabulation builds answers from smaller states in an iterative table.",
+    "example": "dp = [0, 1]\nfor i in range(2, 8): dp.append(dp[i-1] + dp[i-2])\nprint(dp[7])",
+    "output": "13",
+    "line_by_line": "Each state uses already-computed previous states; the table avoids recursion."
+  },
+  {
+    "subject": "DSA & Algorithms",
+    "title": "Time and space complexity",
+    "description": "Big-O describes growth with input size. Auxiliary space measures extra memory used by an algorithm.",
+    "example": "for x in [1, 2, 3, 4]:\n    print(x)",
+    "output": "Prints four values; time O(n), auxiliary space O(1).",
+    "line_by_line": "The loop performs one constant-time action per element and uses no growing data structure."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "OOP: encapsulation",
+    "description": "Encapsulation bundles data and methods and controls how internal state is accessed.",
+    "example": "class Account:\n    def __init__(self, balance): self._balance = balance\n    def deposit(self, amount): self._balance += amount\na = Account(100); a.deposit(50)\nprint(a._balance)",
+    "output": "150",
+    "line_by_line": "The object owns its balance and exposes a method to update it."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "OOP: inheritance and polymorphism",
+    "description": "Inheritance reuses a parent class; polymorphism lets different objects respond to the same method call.",
+    "example": "class Animal:\n    def speak(self): return \"sound\"\nclass Dog(Animal):\n    def speak(self): return \"bark\"\nprint(Dog().speak())",
+    "output": "bark",
+    "line_by_line": "Dog overrides the inherited method, so the subclass implementation is called."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "OOP: abstraction",
+    "description": "Abstraction exposes essential operations while hiding implementation details.",
+    "example": "from abc import ABC, abstractmethod\nclass Shape(ABC):\n    @abstractmethod\n    def area(self): pass",
+    "output": "Abstract classes define a contract; concrete subclasses implement area().",
+    "line_by_line": "An abstract method specifies required behaviour without providing its full implementation."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "DBMS keys and constraints",
+    "description": "Primary keys uniquely identify rows; foreign keys maintain references; NOT NULL and UNIQUE enforce data rules.",
+    "example": "CREATE TABLE Department (\n id INT PRIMARY KEY,\n name VARCHAR(50) UNIQUE\n);",
+    "output": "Creates a table with a primary key and unique department name.",
+    "line_by_line": "Read each constraint and identify which invalid data it prevents."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "SQL SELECT, WHERE and ORDER BY",
+    "description": "SELECT chooses columns, WHERE filters rows, and ORDER BY sorts the result.",
+    "example": "SELECT name, salary\nFROM Employee\nWHERE salary > 30000\nORDER BY salary DESC;",
+    "output": "Returns employees above 30000, highest salary first.",
+    "line_by_line": "Filtering happens before the final result is sorted."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "SQL joins",
+    "description": "INNER JOIN returns matching rows; LEFT JOIN keeps every left-side row and fills unmatched right columns with NULL.",
+    "example": "SELECT e.name, d.name\nFROM Employee e\nLEFT JOIN Department d ON e.dept_id = d.id;",
+    "output": "Lists every employee, including employees without a matching department.",
+    "line_by_line": "The LEFT side is preserved even when no join match exists."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "SQL GROUP BY and HAVING",
+    "description": "GROUP BY forms groups for aggregates; HAVING filters groups after aggregation.",
+    "example": "SELECT dept_id, COUNT(*)\nFROM Employee\nGROUP BY dept_id\nHAVING COUNT(*) > 3;",
+    "output": "Shows departments with more than three employees.",
+    "line_by_line": "COUNT is calculated per department, then HAVING filters those groups."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "SQL subqueries and CTEs",
+    "description": "A subquery nests a query; a CTE names a temporary result using WITH for readability.",
+    "example": "WITH high_paid AS (\n SELECT * FROM Employee WHERE salary > 50000\n)\nSELECT COUNT(*) FROM high_paid;",
+    "output": "Counts employees whose salary exceeds 50000.",
+    "line_by_line": "The CTE is evaluated as a named query expression used by the outer SELECT."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "SQL indexes and query performance",
+    "description": "Indexes speed up suitable lookups but consume storage and add write overhead.",
+    "example": "CREATE INDEX idx_employee_email ON Employee(email);\nSELECT * FROM Employee WHERE email = 'a@example.com';",
+    "output": "Creates an index that can help email equality searches.",
+    "line_by_line": "Indexes are useful for frequent selective lookups; inspect query plans before adding many."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "Database normalization",
+    "description": "Normalization reduces duplication and update anomalies by organizing attributes and relationships.",
+    "example": "-- Example design\nStudent(student_id, name)\nEnrollment(student_id, course_id, grade)",
+    "output": "Student facts live once; enrollment facts belong to the student-course relationship.",
+    "line_by_line": "Separate entities from many-to-many relationship data and define keys."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "Transactions and ACID",
+    "description": "ACID means atomicity, consistency, isolation and durability. Transactions group related changes.",
+    "example": "BEGIN;\nUPDATE Account SET balance = balance - 500 WHERE id = 1;\nUPDATE Account SET balance = balance + 500 WHERE id = 2;\nCOMMIT;",
+    "output": "Both account updates are committed together.",
+    "line_by_line": "A transaction should not leave a transfer half-completed; rollback on failure."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "Operating systems: process and thread",
+    "description": "A process owns resources and an address space; threads share a process address space while executing independently.",
+    "example": "Process: separate memory space\nThread: execution path within a process",
+    "output": "Processes provide stronger isolation; threads can communicate through shared memory.",
+    "line_by_line": "Compare memory ownership, communication cost and failure isolation."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "CPU scheduling",
+    "description": "Scheduling selects which ready process receives CPU time. Common algorithms include FCFS, SJF, priority and round robin.",
+    "example": "Round robin: each ready process receives a fixed time quantum.",
+    "output": "A time quantum improves responsiveness but context switching adds overhead.",
+    "line_by_line": "Compare waiting time, turnaround time, response time and fairness."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "Deadlocks",
+    "description": "Deadlock requires mutual exclusion, hold-and-wait, no preemption and circular wait.",
+    "example": "P1 holds R1 and waits for R2; P2 holds R2 and waits for R1.",
+    "output": "Neither process can proceed until the cycle is broken.",
+    "line_by_line": "Identify the resource-allocation cycle and consider prevention, avoidance or detection."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "Virtual memory and paging",
+    "description": "Virtual memory gives processes a virtual address space; paging maps virtual pages to physical frames.",
+    "example": "Page number + offset → page table lookup → physical frame + offset",
+    "output": "The offset is preserved while the page number is translated.",
+    "line_by_line": "A page fault occurs when a needed page is not currently resident in memory."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "Computer networks: TCP and UDP",
+    "description": "TCP is connection-oriented and reliable; UDP is connectionless with lower protocol overhead.",
+    "example": "TCP: ordered reliable byte stream\nUDP: datagrams without delivery guarantee",
+    "output": "Choose based on reliability, ordering, latency and application needs.",
+    "line_by_line": "Examples include web transfers for TCP and real-time media or DNS queries often using UDP."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "HTTP methods and status codes",
+    "description": "GET retrieves, POST submits, PUT replaces, PATCH partially updates, DELETE removes.",
+    "example": "200 OK\n201 Created\n400 Bad Request\n401 Unauthorized\n404 Not Found\n500 Server Error",
+    "output": "These status codes describe common request outcomes.",
+    "line_by_line": "Distinguish authentication (401) from authorization (403) and client errors from server errors."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "REST API principles",
+    "description": "REST APIs expose resources through URLs and use HTTP methods with stateless requests.",
+    "example": "GET /api/students/12\nPOST /api/students",
+    "output": "The first retrieves a resource; the second creates a resource.",
+    "line_by_line": "Keep resource names clear and represent state through standard HTTP semantics."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "Git fundamentals",
+    "description": "Git tracks changes as commits. Branches support isolated work; merge integrates changes.",
+    "example": "git status\ngit add .\ngit commit -m \"Add lesson notes\"",
+    "output": "Shows status, stages changes and records a commit.",
+    "line_by_line": "Understand working tree, staging area, local repository and remote repository."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "Resume and project explanation",
+    "description": "A strong project explanation states the problem, users, architecture, your contribution, measurable result and trade-offs.",
+    "example": "Problem → Approach → Tech stack → Your contribution → Result",
+    "output": "A concise structure for a clear technical project walkthrough.",
+    "line_by_line": "Prepare to explain one design decision, one challenge and how you validated the result."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "Technical interview problem solving",
+    "description": "Clarify inputs and constraints, propose a baseline, optimize, test edge cases and analyze complexity.",
+    "example": "Example checklist: empty input, one item, duplicates, negatives, large input",
+    "output": "A repeatable process prevents coding before the problem is understood.",
+    "line_by_line": "Explain your reasoning aloud and test boundary cases before finalizing."
+  },
+  {
+    "subject": "Core CS & Interviews",
+    "title": "HR interview: STAR method",
+    "description": "STAR structures behavioural answers as Situation, Task, Action and Result.",
+    "example": "Situation: context\nTask: responsibility\nAction: what you did\nResult: measurable outcome",
+    "output": "A concise behavioural answer with a clear result.",
+    "line_by_line": "Use a real example and focus most of the answer on your own actions."
+  },
+  {
+    "subject": "Java, C & C++",
+    "title": "Java classes and objects",
+    "description": "A class defines fields and methods; an object is an instance of that class.",
+    "example": "class Student {\n    String name;\n    Student(String n) { name = n; }\n}\nStudent s = new Student(\"Sakthi\");\nSystem.out.println(s.name);",
+    "output": "Sakthi",
+    "line_by_line": "The constructor initializes the field when the object is created."
+  },
+  {
+    "subject": "Java, C & C++",
+    "title": "Java interfaces",
+    "description": "An interface defines behaviour that implementing classes must provide.",
+    "example": "interface Printable { void print(); }\nclass Report implements Printable {\n public void print() { System.out.println(\"Ready\"); }\n}",
+    "output": "Ready",
+    "line_by_line": "The class supplies the implementation of the interface method."
+  },
+  {
+    "subject": "Java, C & C++",
+    "title": "Java collections",
+    "description": "ArrayList is a resizable list; HashSet stores unique values; HashMap stores key-value pairs.",
+    "example": "import java.util.*;\nSet<Integer> s = new HashSet<>();\ns.add(2); s.add(2);\nSystem.out.println(s.size());",
+    "output": "1",
+    "line_by_line": "Adding the same value twice does not create a second set element."
+  },
+  {
+    "subject": "Java, C & C++",
+    "title": "C pointers and arrays",
+    "description": "A pointer stores an address. Array names often convert to pointers to their first element in expressions.",
+    "example": "int a[] = {10, 20, 30};\nint *p = a;\nprintf(\"%d\", *(p + 1));",
+    "output": "20",
+    "line_by_line": "Pointer arithmetic advances by elements of the pointed-to type."
+  },
+  {
+    "subject": "Java, C & C++",
+    "title": "C++ references and STL",
+    "description": "References alias existing objects; STL containers and algorithms provide reusable data structures and operations.",
+    "example": "#include <vector>\n#include <algorithm>\nstd::vector<int> v{3,1,2};\nstd::sort(v.begin(), v.end());",
+    "output": "1 2 3",
+    "line_by_line": "sort rearranges the vector range in ascending order by default."
+  }
+]

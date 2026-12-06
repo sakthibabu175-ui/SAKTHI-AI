@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAKTHI AI | Student Login</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #10172b, #29245b, #5743a5);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    padding: 42px 32px;
+    border-radius: 24px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+    background: linear-gradient(135deg, #7656ef, #392c9b);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto auto 20px;
+    border-radius: 20px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+h1 {
+    color: #211d46;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #77758a;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+label {
+    display: block;
+    text-align: left;
+    color: #292548;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #dedbed;
+    border-radius: 12px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #7656ef;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #7656ef, #392c9b);
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.footer {
+    margin-top: 25px;
+    color: #999;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-card">
+
+    <div class="logo">S</div>
+
+    <h1>Welcome to SAKTHI AI ✨</h1>
+
+    <p class="subtitle">
+        Your journey towards coding excellence
+        and placement success starts here.
+    </p>
+
+    <form id="login-form">
+
+        <label for="student-name">Enter your name</label>
+
+        <input
+            type="text"
+            id="student-name"
+            placeholder="Enter your full name"
+            maxlength="60"
+            autocomplete="name"
+            required
+        >
+
+        <button type="submit">
+            Start Learning →
+        </button>
+
+    </form>
+
+    <div class="footer">
+        LEARN • PRACTISE • SUCCEED
+        <br><br>
+        © 2026 SAKTHI AI
+    </div>
+
+</div>
+
+<script>
+document.getElementById("login-form").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const enteredName = document
+        .getElementById("student-name")
+        .value.trim();
+
+    if (!enteredName) {
+        alert("Please enter your name.");
+        return;
+    }
+
+    localStorage.setItem("sakthiStudentName", enteredName);
+
+    window.location.href = "/dashboard";
+
+});
+</script>
+
+</body>
+</html>

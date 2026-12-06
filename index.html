@@ -1,0 +1,205 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10172b">
+<title>SAKTHI AI | Placement Preparation</title>
+<link rel="stylesheet" href="/static/style.css?v=20261206-complete2">
+</head>
+
+<body>
+<div class="app-shell">
+
+<aside class="sidebar">
+<a class="brand" href="#home">
+<span class="brand-mark">S</span>
+<span>SAKTHI <small>LEARN • PRACTISE • SUCCEED</small></span>
+</a>
+
+<nav>
+<a class="nav active" href="#home">⌂ <span>Overview</span></a>
+<a class="nav" href="#lessons">▤ <span>Lessons</span></a>
+<a class="nav" href="#coding">⌘ <span>Coding Practice</span></a>
+<a class="nav" href="#aptitude">◈ <span>Aptitude tests</span></a>
+<a class="nav" href="#progress">◷ <span>My progress</span></a>
+</nav>
+
+<div class="side-note">
+<b>Small steps. Big offers.</b>
+<p>Build skills one practice session at a time.</p>
+</div>
+
+<div class="side-foot">FREE PLACEMENT PREP</div>
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+<div>
+<span class="eyebrow">YOUR CAREER, YOUR PACE</span>
+
+<h1>Good to see you, <span id="student-name">Student</span> <span>✦</span></h1>
+
+<p>Learn consistently. Get placement-ready.</p>
+</div>
+
+<div class="avatar" id="student-avatar">S</div>
+</header>
+
+<section id="home" class="section">
+<div class="hero">
+<div>
+<span class="pill">✦ YOUR LEARNING SPACE</span>
+<h2>Turn your preparation<br>into <em>progress.</em></h2>
+<p>Structured lessons, curated coding practice and timed aptitude tests — all in one place.</p>
+<a class="primary" href="#lessons">Start learning <span>→</span></a>
+</div>
+
+<div class="hero-art">
+<div class="orbit o1"></div>
+<div class="orbit o2"></div>
+<div class="book">{ }</div>
+<div class="float f1">01 <small>LEARN</small></div>
+<div class="float f2">02 <small>PRACTISE</small></div>
+<div class="float f3">03 <small>GROW</small></div>
+</div>
+</div>
+
+<div class="stats" id="stats">
+<div class="stat">
+<span>Learning modules</span>
+<b id="stat-lessons">—</b>
+<small>Across core subjects</small>
+</div>
+<div class="stat">
+<span>Coding problems</span>
+<b id="stat-coding">—</b>
+<small>Topic-wise practice bank</small>
+</div>
+<div class="stat">
+<span>Aptitude questions</span>
+<b id="stat-aptitude">—</b>
+<small>Three difficulty levels</small>
+</div>
+<div class="stat">
+<span>Completed activities</span>
+<b id="stat-done">—</b>
+<small>Your saved progress</small>
+</div>
+</div>
+</section>
+
+<section id="lessons" class="section">
+<div class="section-head">
+<div>
+<span class="eyebrow">BUILD YOUR FOUNDATION</span>
+<h2>Interview lessons</h2>
+<p>Concepts, examples and expected outputs.</p>
+</div>
+<span class="count" id="lesson-count">CURRICULUM</span>
+</div>
+<div class="filter-row">
+<select id="subject-filter"><option value="All">All subjects</option></select>
+<input id="lesson-search" placeholder="Search a concept...">
+</div>
+<div id="lesson-grid" class="lesson-grid"></div>
+</section>
+
+<section id="coding" class="section">
+<div class="section-head">
+<div>
+<span class="eyebrow">THINK. CODE. REPEAT.</span>
+<h2>Coding Practice</h2>
+<p>Complete topic-wise coding practice. Open a problem link and mark it done to track your progress.</p>
+</div>
+<span class="count" id="coding-count">PROBLEM BANK</span>
+</div>
+<div class="filter-row">
+<select id="topic-filter"><option>All</option></select>
+<input id="coding-search" placeholder="Search coding problems...">
+</div>
+<div id="coding-list" class="problem-list"></div>
+</section>
+
+<section id="aptitude" class="section">
+<div class="section-head">
+<div>
+<span class="eyebrow">TEST YOUR THINKING</span>
+<h2>Aptitude practice</h2>
+<p>Quantitative, logical reasoning and verbal ability.</p>
+</div>
+<span class="count">TIMED QUIZ</span>
+</div>
+
+<div class="quiz-config">
+<label>Category
+<select id="apt-category">
+<option>All</option>
+<option>Quantitative</option>
+<option>Logical Reasoning</option>
+<option>Verbal Ability</option>
+</select>
+</label>
+
+<label>Difficulty
+<select id="apt-level">
+<option>All</option>
+<option>Beginner</option>
+<option>Intermediate</option>
+<option>Advanced</option>
+</select>
+</label>
+
+<label>Questions
+<select id="apt-limit">
+<option value="10">10 questions</option>
+<option value="15" selected>15 questions</option>
+<option value="20">20 questions</option>
+</select>
+</label>
+
+<button class="primary" id="start-quiz">Start test →</button>
+</div>
+<div id="quiz-area"></div>
+</section>
+
+<section id="progress" class="section">
+<div class="section-head">
+<div>
+<span class="eyebrow">YOUR CONSISTENCY COUNTS</span>
+<h2>My progress</h2>
+<p>Your completed coding activities and recent test scores.</p>
+</div>
+</div>
+<div id="progress-area" class="progress-panel"></div>
+</section>
+
+<footer>
+SAKTHI AI
+<span>Made for focused learning · Free offline practice</span>
+</footer>
+
+</main>
+</div>
+
+<script>
+(function () {
+    const name = localStorage.getItem("sakthiStudentName");
+
+    if (name && name.trim()) {
+        const studentName = name.trim();
+
+        document.getElementById("student-name").textContent = studentName;
+
+        document.getElementById("student-avatar").textContent =
+            studentName.charAt(0).toUpperCase();
+    }
+})();
+</script>
+
+<script src="/static/app.js?v=20261206-complete1"></script>
+
+</body>
+</html>
