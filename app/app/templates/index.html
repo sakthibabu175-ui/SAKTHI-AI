@@ -5,10 +5,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#10172b">
-<title>SAKTHI AI | Placement Preparation</title>
+<meta name="description" content="SAKTHI AI - Your personal programming and placement preparation platform.">
+<title>SAKTHI AI | Learn. Practise. Get Placed.</title>
 <link rel="stylesheet" href="/static/style.css?v=20261206-complete2">
 </head>
-
 <body>
 <div class="app-shell">
 
@@ -18,52 +18,47 @@
 <span>SAKTHI <small>LEARN • PRACTISE • SUCCEED</small></span>
 </a>
 
-<nav>
-<a class="nav active" href="#home">⌂ <span>Overview</span></a>
-<a class="nav" href="#lessons">▤ <span>Lessons</span></a>
-<a class="nav" href="#coding">⌘ <span>Coding Practice</span></a>
-<a class="nav" href="#aptitude">◈ <span>Aptitude tests</span></a>
-<a class="nav" href="#progress">◷ <span>My progress</span></a>
+<nav aria-label="Main navigation">
+<a class="nav active" href="#home">⌂ <span>Dashboard</span></a>
+<a class="nav" href="#lessons">▤ <span>Learning Hub</span></a>
+<a class="nav" href="#coding">⌘ <span>Coding Challenges</span></a>
+<a class="nav" href="#aptitude">◈ <span>Aptitude & Reasoning</span></a>
+<a class="nav" href="#progress">◷ <span>My Progress</span></a>
 </nav>
 
 <div class="side-note">
-<b>Small steps. Big offers.</b>
-<p>Build skills one practice session at a time.</p>
+<b>Your dream career starts here.</b>
+<p>Learn something new. Practise every day. Move closer to your goals.</p>
 </div>
-
-<div class="side-foot">FREE PLACEMENT PREP</div>
+<div class="side-foot">YOUR FREE PLACEMENT COMPANION</div>
 </aside>
 
 <main class="main">
 
 <header class="topbar">
 <div>
-<span class="eyebrow">YOUR CAREER, YOUR PACE</span>
-
-<h1>Good to see you, <span id="student-name">Student</span> <span>✦</span></h1>
-
-<p>Learn consistently. Get placement-ready.</p>
+<span class="eyebrow">YOUR LEARNING JOURNEY</span>
+<h1>Welcome back, <span id="student-name">Student</span> <span>✦</span></h1>
+<p>Every skill you build brings you closer to your dream job.</p>
 </div>
-
 <div class="avatar" id="student-avatar">S</div>
 </header>
 
 <section id="home" class="section">
 <div class="hero">
 <div>
-<span class="pill">✦ YOUR LEARNING SPACE</span>
-<h2>Turn your preparation<br>into <em>progress.</em></h2>
-<p>Structured lessons, curated coding practice and timed aptitude tests — all in one place.</p>
-<a class="primary" href="#lessons">Start learning <span>→</span></a>
+<span class="pill">✦ YOUR PERSONAL LEARNING SPACE</span>
+<h2>Learn today.<br>Become <em>career-ready.</em></h2>
+<p>Build strong programming foundations, sharpen your problem-solving skills and prepare confidently for placement interviews.</p>
+<a class="primary" href="#lessons">Explore learning hub <span>→</span></a>
 </div>
-
 <div class="hero-art">
 <div class="orbit o1"></div>
 <div class="orbit o2"></div>
 <div class="book">{ }</div>
 <div class="float f1">01 <small>LEARN</small></div>
 <div class="float f2">02 <small>PRACTISE</small></div>
-<div class="float f3">03 <small>GROW</small></div>
+<div class="float f3">03 <small>ACHIEVE</small></div>
 </div>
 </div>
 
@@ -71,22 +66,22 @@
 <div class="stat">
 <span>Learning modules</span>
 <b id="stat-lessons">—</b>
-<small>Across core subjects</small>
+<small>Learn concepts step by step</small>
 </div>
 <div class="stat">
-<span>Coding problems</span>
+<span>Coding challenges</span>
 <b id="stat-coding">—</b>
-<small>Topic-wise practice bank</small>
+<small>Build your coding confidence</small>
 </div>
 <div class="stat">
 <span>Aptitude questions</span>
 <b id="stat-aptitude">—</b>
-<small>Three difficulty levels</small>
+<small>Improve speed and accuracy</small>
 </div>
 <div class="stat">
-<span>Completed activities</span>
+<span>Activities completed</span>
 <b id="stat-done">—</b>
-<small>Your saved progress</small>
+<small>Track your achievements</small>
 </div>
 </div>
 </section>
@@ -94,15 +89,15 @@
 <section id="lessons" class="section">
 <div class="section-head">
 <div>
-<span class="eyebrow">BUILD YOUR FOUNDATION</span>
-<h2>Interview lessons</h2>
-<p>Concepts, examples and expected outputs.</p>
+<span class="eyebrow">LEARN WITH CLARITY</span>
+<h2>Programming & Interview Lessons</h2>
+<p>Understand important concepts through explanations, practical examples and expected outputs.</p>
 </div>
-<span class="count" id="lesson-count">CURRICULUM</span>
+<span class="count" id="lesson-count">LEARNING MODULES</span>
 </div>
 <div class="filter-row">
 <select id="subject-filter"><option value="All">All subjects</option></select>
-<input id="lesson-search" placeholder="Search a concept...">
+<input id="lesson-search" placeholder="Search lessons and concepts..." aria-label="Search lessons">
 </div>
 <div id="lesson-grid" class="lesson-grid"></div>
 </section>
@@ -110,15 +105,15 @@
 <section id="coding" class="section">
 <div class="section-head">
 <div>
-<span class="eyebrow">THINK. CODE. REPEAT.</span>
-<h2>Coding Practice</h2>
-<p>Complete topic-wise coding practice. Open a problem link and mark it done to track your progress.</p>
+<span class="eyebrow">PRACTISE TO IMPROVE</span>
+<h2>Coding Challenges</h2>
+<p>Strengthen your programming logic with topic-wise problems. Practise, complete challenges and monitor your progress.</p>
 </div>
-<span class="count" id="coding-count">PROBLEM BANK</span>
+<span class="count" id="coding-count">CODING LIBRARY</span>
 </div>
 <div class="filter-row">
 <select id="topic-filter"><option>All</option></select>
-<input id="coding-search" placeholder="Search coding problems...">
+<input id="coding-search" placeholder="Find a coding challenge..." aria-label="Search coding challenges">
 </div>
 <div id="coding-list" class="problem-list"></div>
 </section>
@@ -126,15 +121,15 @@
 <section id="aptitude" class="section">
 <div class="section-head">
 <div>
-<span class="eyebrow">TEST YOUR THINKING</span>
-<h2>Aptitude practice</h2>
-<p>Quantitative, logical reasoning and verbal ability.</p>
+<span class="eyebrow">THINK SMARTER. RESPOND FASTER.</span>
+<h2>Aptitude & Reasoning Tests</h2>
+<p>Prepare for placement assessments with quantitative aptitude, logical reasoning and verbal ability practice.</p>
 </div>
-<span class="count">TIMED QUIZ</span>
+<span class="count">PRACTICE ASSESSMENT</span>
 </div>
 
 <div class="quiz-config">
-<label>Category
+<label>Choose a category
 <select id="apt-category">
 <option>All</option>
 <option>Quantitative</option>
@@ -142,8 +137,7 @@
 <option>Verbal Ability</option>
 </select>
 </label>
-
-<label>Difficulty
+<label>Select difficulty
 <select id="apt-level">
 <option>All</option>
 <option>Beginner</option>
@@ -151,16 +145,14 @@
 <option>Advanced</option>
 </select>
 </label>
-
-<label>Questions
+<label>Number of questions
 <select id="apt-limit">
 <option value="10">10 questions</option>
 <option value="15" selected>15 questions</option>
 <option value="20">20 questions</option>
 </select>
 </label>
-
-<button class="primary" id="start-quiz">Start test →</button>
+<button class="primary" id="start-quiz">Begin practice test →</button>
 </div>
 <div id="quiz-area"></div>
 </section>
@@ -168,9 +160,9 @@
 <section id="progress" class="section">
 <div class="section-head">
 <div>
-<span class="eyebrow">YOUR CONSISTENCY COUNTS</span>
-<h2>My progress</h2>
-<p>Your completed coding activities and recent test scores.</p>
+<span class="eyebrow">EVERY STEP IS AN ACHIEVEMENT</span>
+<h2>Your Learning Progress</h2>
+<p>Review completed coding challenges and your recent aptitude test results.</p>
 </div>
 </div>
 <div id="progress-area" class="progress-panel"></div>
@@ -178,28 +170,22 @@
 
 <footer>
 SAKTHI AI
-<span>Made for focused learning · Free offline practice</span>
+<span>Learn with purpose · Practise with confidence · Prepare for success</span>
 </footer>
-
 </main>
 </div>
 
 <script>
 (function () {
     const name = localStorage.getItem("sakthiStudentName");
-
     if (name && name.trim()) {
         const studentName = name.trim();
-
         document.getElementById("student-name").textContent = studentName;
-
         document.getElementById("student-avatar").textContent =
             studentName.charAt(0).toUpperCase();
     }
 })();
 </script>
-
 <script src="/static/app.js?v=20261206-complete1"></script>
-
 </body>
 </html>
