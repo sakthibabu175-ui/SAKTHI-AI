@@ -1,0 +1,2618 @@
+[
+  {
+    "id": 1,
+    "topic": "Basic Mathematics",
+    "title": "Find even or odd",
+    "url": "https://practice.geeksforgeeks.org/problems/odd-or-even3618/1"
+  },
+  {
+    "id": 2,
+    "topic": "Basic Mathematics",
+    "title": "Find last digit in a number",
+    "url": "https://www.geeksforgeeks.org/problems/find-last-digit-of-ab-for-largenumbers1936/1"
+  },
+  {
+    "id": 3,
+    "topic": "Basic Mathematics",
+    "title": "Count digits in a number",
+    "url": "https://practice.geeksforgeeks.org/problems/count-digits5716/1"
+  },
+  {
+    "id": 4,
+    "topic": "Basic Mathematics",
+    "title": "Reverse a number",
+    "url": "https://www.geeksforgeeks.org/problems/reverse-digit0316/1"
+  },
+  {
+    "id": 5,
+    "topic": "Basic Mathematics",
+    "title": "Find power of a number",
+    "url": "https://www.geeksforgeeks.org/problems/power-of-numbers-1587115620/1"
+  },
+  {
+    "id": 6,
+    "topic": "Basic Mathematics",
+    "title": "GCD of two numbers",
+    "url": "https://practice.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1"
+  },
+  {
+    "id": 7,
+    "topic": "Basic Mathematics",
+    "title": "Print all divisors of a number",
+    "url": "https://www.codingninjas.com/studio/problems/print-all-divisors-of-anumber_1164188"
+  },
+  {
+    "id": 8,
+    "topic": "Basic Mathematics",
+    "title": "Prime number",
+    "url": "https://practice.geeksforgeeks.org/problems/prime-number2314/1"
+  },
+  {
+    "id": 9,
+    "topic": "Basic Mathematics",
+    "title": "Armstrong number",
+    "url": "https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1"
+  },
+  {
+    "id": 10,
+    "topic": "Basic Mathematics",
+    "title": "Check palindrome of number",
+    "url": "https://practice.geeksforgeeks.org/problems/palindrome0746/1"
+  },
+  {
+    "id": 11,
+    "topic": "Basic Mathematics",
+    "title": "Square root of a number",
+    "url": "https://www.geeksforgeeks.org/problems/square-root/1"
+  },
+  {
+    "id": 12,
+    "topic": "Basic Mathematics",
+    "title": "Perfect number",
+    "url": "https://practice.geeksforgeeks.org/problems/perfect-numbers3207/1"
+  },
+  {
+    "id": 13,
+    "topic": "Arrays",
+    "title": "Find third largest element",
+    "url": "https://practice.geeksforgeeks.org/problems/third-largest-element/1"
+  },
+  {
+    "id": 14,
+    "topic": "Arrays",
+    "title": "Search an element in array",
+    "url": "https://www.geeksforgeeks.org/problems/search-an-element-in-an-array1587115621/1"
+  },
+  {
+    "id": 15,
+    "topic": "Arrays",
+    "title": "Find missing number in array",
+    "url": "https://practice.geeksforgeeks.org/problems/missing-number-in-array1416/1"
+  },
+  {
+    "id": 16,
+    "topic": "Arrays",
+    "title": "Sort an array of 0s , 1s and 2s",
+    "url": "https://www.geeksforgeeks.org/problems/sort-an-array-of-0s-1s-and2s4231/1?"
+  },
+  {
+    "id": 17,
+    "topic": "Arrays",
+    "title": "Check if two arrays are equal or not",
+    "url": "https://www.geeksforgeeks.org/problems/check-if-two-arrays-are-equal-ornot3847/1?"
+  },
+  {
+    "id": 18,
+    "topic": "Arrays",
+    "title": "Rotate the array by 1",
+    "url": "https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-byone2614/1?"
+  },
+  {
+    "id": 19,
+    "topic": "Arrays",
+    "title": "Rotate the array by K",
+    "url": "https://www.codingninjas.com/studio/problems/rotate-array_1230543"
+  },
+  {
+    "id": 20,
+    "topic": "Arrays",
+    "title": "Array subset of another array",
+    "url": "https://www.geeksforgeeks.org/problems/array-subset-of-anotherarray2317/1"
+  },
+  {
+    "id": 21,
+    "topic": "Arrays",
+    "title": "Find pair with given sum",
+    "url": "https://www.geeksforgeeks.org/problems/key-pair5616/1?"
+  },
+  {
+    "id": 22,
+    "topic": "Arrays",
+    "title": "3 Sum",
+    "url": "https://www.geeksforgeeks.org/problems/triplet-sum-in-array1587115621/1?"
+  },
+  {
+    "id": 23,
+    "topic": "Arrays",
+    "title": "4 Sum",
+    "url": "https://leetcode.com/problems/4sum/"
+  },
+  {
+    "id": 24,
+    "topic": "Arrays",
+    "title": "Find triplets with zero sum",
+    "url": "https://www.geeksforgeeks.org/problems/find-triplets-with-zero-sum/1"
+  },
+  {
+    "id": 25,
+    "topic": "Arrays",
+    "title": "Union of two arrays",
+    "url": "https://www.geeksforgeeks.org/problems/union-of-two-arrays3538/1"
+  },
+  {
+    "id": 26,
+    "topic": "Arrays",
+    "title": "Intersection of two arrays",
+    "url": "https://www.geeksforgeeks.org/problems/intersection-of-two-arrays2404/1?"
+  },
+  {
+    "id": 27,
+    "topic": "Arrays",
+    "title": "not always you will have pointers at start and end)",
+    "url": "https://www.geeksforgeeks.org/problems/remove-duplicate-elements-fromsorted-array/1?"
+  },
+  {
+    "id": 28,
+    "topic": "Arrays",
+    "title": "kth element of 2 sorted arrays",
+    "url": "https://www.geeksforgeeks.org/problems/k-th-element-of-two-sortedarray1317/1?"
+  },
+  {
+    "id": 29,
+    "topic": "Arrays",
+    "title": "Length of longest subarray with sum k",
+    "url": "https://www.geeksforgeeks.org/problems/longest-sub-array-with-sumk0809/1?"
+  },
+  {
+    "id": 30,
+    "topic": "Arrays",
+    "title": "Trapping rain water",
+    "url": "https://www.geeksforgeeks.org/problems/trapping-rain-water1587115621/1?"
+  },
+  {
+    "id": 31,
+    "topic": "Arrays",
+    "title": "Majority element",
+    "url": "https://leetcode.com/problems/majority-element/"
+  },
+  {
+    "id": 32,
+    "topic": "Arrays",
+    "title": "Kadane's algo",
+    "url": "https://practice.geeksforgeeks.org/problems/kadanes-algorithm1587115620/1"
+  },
+  {
+    "id": 33,
+    "topic": "Arrays",
+    "title": "Count inversions",
+    "url": "https://practice.geeksforgeeks.org/problems/inversion-of-array1587115620/1"
+  },
+  {
+    "id": 34,
+    "topic": "Arrays",
+    "title": "Merge intervals",
+    "url": "https://leetcode.com/problems/merge-intervals/"
+  },
+  {
+    "id": 35,
+    "topic": "Arrays",
+    "title": "Maximum product subarray",
+    "url": "https://practice.geeksforgeeks.org/problems/maximum-productsubarray3604/1"
+  },
+  {
+    "id": 36,
+    "topic": "Arrays",
+    "title": "Next permutation",
+    "url": "https://leetcode.com/problems/next-permutation/"
+  },
+  {
+    "id": 37,
+    "topic": "Arrays",
+    "title": "Seive of eranthoses",
+    "url": "https://www.geeksforgeeks.org/problems/sieve-of-eratosthenes5242/1"
+  },
+  {
+    "id": 38,
+    "topic": "Arrays",
+    "title": "commonly you can use this technique)",
+    "url": "https://practice.geeksforgeeks.org/problems/frequency-of-array-elements1587115620/1"
+  },
+  {
+    "id": 39,
+    "topic": "Arrays",
+    "title": "Search in a matrix",
+    "url": "https://leetcode.com/problems/search-a-2d-matrix/"
+  },
+  {
+    "id": 40,
+    "topic": "Arrays",
+    "title": "Rotate by 90 degree",
+    "url": "https://www.geeksforgeeks.org/problems/rotate-by-90-degree-1587115621/1"
+  },
+  {
+    "id": 41,
+    "topic": "Arrays",
+    "title": "Maximum num of 1's row",
+    "url": "https://www.geeksforgeeks.org/problems/row-with-minimum-number-of1s5430/1?"
+  },
+  {
+    "id": 42,
+    "topic": "Arrays",
+    "title": "Left rotate matrix k times",
+    "url": "https://practice.geeksforgeeks.org/problems/left-rotate-matrix-k-times2351/1"
+  },
+  {
+    "id": 43,
+    "topic": "Arrays",
+    "title": "Print matrix in diagonal pattern",
+    "url": "https://www.geeksforgeeks.org/problems/print-matrix-in-diagonal-pattern/1?"
+  },
+  {
+    "id": 44,
+    "topic": "Arrays",
+    "title": "Set matrix zeros",
+    "url": "https://leetcode.com/problems/set-matrix-zeroes/"
+  },
+  {
+    "id": 45,
+    "topic": "Binary Search",
+    "title": "Print 1 to N using recursion",
+    "url": "https://www.geeksforgeeks.org/problems/print-1-to-n-without-using-loops1587115620/1"
+  },
+  {
+    "id": 46,
+    "topic": "Binary Search",
+    "title": "Factorial of N numbers",
+    "url": "https://practice.geeksforgeeks.org/problems/factorial5739/1"
+  },
+  {
+    "id": 47,
+    "topic": "Binary Search",
+    "title": "Fibonacci series using recursion",
+    "url": "https://www.geeksforgeeks.org/problems/nth-fibonacci-number1335/1?"
+  },
+  {
+    "id": 48,
+    "topic": "Binary Search",
+    "title": "Print pattern",
+    "url": "https://www.geeksforgeeks.org/problems/print-pattern3549/1?"
+  },
+  {
+    "id": 49,
+    "topic": "Binary Search",
+    "title": "Recursive implementation of atoi",
+    "url": "https://practice.geeksforgeeks.org/problems/implement-atoi/1?"
+  },
+  {
+    "id": 50,
+    "topic": "Binary Search",
+    "title": "Pascal triangle",
+    "url": "https://www.geeksforgeeks.org/problems/pascal-triangle0652/1?"
+  },
+  {
+    "id": 51,
+    "topic": "Binary Search",
+    "title": "Search in a sorted array",
+    "url": "https://www.geeksforgeeks.org/problems/who-will-win-1587115621/1?"
+  },
+  {
+    "id": 52,
+    "topic": "Binary Search",
+    "title": "Find floor and ceil in sorted array",
+    "url": "https://www.geeksforgeeks.org/problems/floor-in-a-sorted-array1587115620/1"
+  },
+  {
+    "id": 53,
+    "topic": "Binary Search",
+    "title": "Find first and last occurence of element in sorted array",
+    "url": "https://www.geeksforgeeks.org/problems/first-and-last-occurrences-ofx3116/1?page=1&category=Binary%20Search&sortBy=submissions"
+  },
+  {
+    "id": 54,
+    "topic": "Binary Search",
+    "title": "Find missing num from 1 to N",
+    "url": "https://leetcode.com/problems/missing-number/"
+  },
+  {
+    "id": 55,
+    "topic": "Binary Search",
+    "title": "Search for element in infinite array",
+    "url": "https://www.codingninjas.com/studio/problems/search-in-infinite-sorted-0-1array_696193"
+  },
+  {
+    "id": 56,
+    "topic": "Binary Search",
+    "title": "Search element in sorted rotated array",
+    "url": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/"
+  },
+  {
+    "id": 57,
+    "topic": "Binary Search",
+    "title": "needed, once you learnt this, solve the below by yourself,even try to solve this also by yourself",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-number-in-a-sortedrotated-array-1587115620/1?page=1&category=Binary%"
+  },
+  {
+    "id": 58,
+    "topic": "Binary Search",
+    "title": "Number of times array is sorted",
+    "url": "https://www.geeksforgeeks.org/problems/rotation4723/1?"
+  },
+  {
+    "id": 59,
+    "topic": "Binary Search",
+    "title": "Find the peak element",
+    "url": "https://www.geeksforgeeks.org/problems/peak-element/1?"
+  },
+  {
+    "id": 60,
+    "topic": "Binary Search",
+    "title": "Find row with maximum number of 1's",
+    "url": "https://www.geeksforgeeks.org/problems/binary-matrix-having-maximumnumber-of-1s--170647/1?page=2&category=Binary%"
+  },
+  {
+    "id": 61,
+    "topic": "Binary Search",
+    "title": "Search in row wise column wise sorted matrix",
+    "url": "https://www.geeksforgeeks.org/problems/search-in-a-matrix-1587115621/1?"
+  },
+  {
+    "id": 62,
+    "topic": "Binary Search",
+    "title": "Search in sorted matrix II",
+    "url": "https://leetcode.com/problems/search-a-2d-matrix-ii/"
+  },
+  {
+    "id": 63,
+    "topic": "Binary Search",
+    "title": "Find peak in sorted matrix",
+    "url": "https://leetcode.com/problems/find-a-peak-element-ii/"
+  },
+  {
+    "id": 64,
+    "topic": "Binary Search",
+    "title": "Aggressive cows",
+    "url": "https://www.geeksforgeeks.org/problems/aggressive-cows/1?"
+  },
+  {
+    "id": 65,
+    "topic": "Binary Search",
+    "title": "Allocate minimum pages",
+    "url": "https://www.geeksforgeeks.org/problems/allocate-minimum-number-ofpages0937/1?"
+  },
+  {
+    "id": 66,
+    "topic": "Binary Search",
+    "title": "Painter partition",
+    "url": "https://www.geeksforgeeks.org/problems/the-painters-partitionproblem1535/1?page=1&category=Binary%20Search&sortBy=submissions"
+  },
+  {
+    "id": 67,
+    "topic": "Binary Search",
+    "title": "Split array largest sum",
+    "url": "https://www.geeksforgeeks.org/problems/split-array-largest-sum--141634/1?"
+  },
+  {
+    "id": 68,
+    "topic": "Binary Search",
+    "title": "Minimum num of days to make m bouquets",
+    "url": "https://leetcode.com/problems/minimum-number-of-days-to-make-mbouquets/"
+  },
+  {
+    "id": 69,
+    "topic": "Binary Search",
+    "title": "Capacity to ship packages within D days",
+    "url": "https://www.geeksforgeeks.org/problems/capacity-to-ship-packages-withind-days/1?page=2&category=Binary%20Search&sortBy=submissions"
+  },
+  {
+    "id": 70,
+    "topic": "Binary Search",
+    "title": "koko eating bananas",
+    "url": "https://leetcode.com/problems/koko-eating-bananas/"
+  },
+  {
+    "id": 71,
+    "topic": "Binary Search",
+    "title": "kth smallest number in matrix multiplication table",
+    "url": "https://leetcode.com/problems/kth-smallest-number-in-multiplication-table/"
+  },
+  {
+    "id": 72,
+    "topic": "Binary Search",
+    "title": "kth smallest pair distance",
+    "url": "https://leetcode.com/problems/find-k-th-smallest-pair-distance/"
+  },
+  {
+    "id": 73,
+    "topic": "Binary Search",
+    "title": "Ugly number II",
+    "url": "https://leetcode.com/problems/ugly-number-ii/"
+  },
+  {
+    "id": 74,
+    "topic": "Binary Search",
+    "title": "Bubble sort",
+    "url": "https://www.geeksforgeeks.org/problems/bubble-sort/1?"
+  },
+  {
+    "id": 75,
+    "topic": "Binary Search",
+    "title": "Selection sort",
+    "url": "https://www.geeksforgeeks.org/problems/selection-sort/1?"
+  },
+  {
+    "id": 76,
+    "topic": "Binary Search",
+    "title": "Insertion sort",
+    "url": "https://www.geeksforgeeks.org/problems/insertion-sort/1?"
+  },
+  {
+    "id": 77,
+    "topic": "Binary Search",
+    "title": "Merge sort",
+    "url": "https://www.geeksforgeeks.org/problems/merge-sort/1?"
+  },
+  {
+    "id": 78,
+    "topic": "Binary Search",
+    "title": "Quick sort",
+    "url": "https://www.geeksforgeeks.org/problems/quick-sort/1?"
+  },
+  {
+    "id": 79,
+    "topic": "Linked Lists",
+    "title": "Search in linked list",
+    "url": "https://www.geeksforgeeks.org/problems/search-in-linked-list-1664434326/1"
+  },
+  {
+    "id": 80,
+    "topic": "Linked Lists",
+    "title": "Reverse a linked list",
+    "url": "https://www.geeksforgeeks.org/problems/reverse-a-linked-list/1?"
+  },
+  {
+    "id": 81,
+    "topic": "Linked Lists",
+    "title": "Check if LL is a Palindrome",
+    "url": "https://www.geeksforgeeks.org/problems/check-if-linked-list-ispallindrome/1?page=1&category=Linked%20List&sortBy=submissions"
+  },
+  {
+    "id": 82,
+    "topic": "Linked Lists",
+    "title": "Insert in middle of linked list",
+    "url": "https://www.geeksforgeeks.org/problems/insert-in-middle-of-linked-list/1?"
+  },
+  {
+    "id": 83,
+    "topic": "Linked Lists",
+    "title": "Find the intersection point of Y LL",
+    "url": "https://www.geeksforgeeks.org/problems/intersection-point-in-y-shappedlinked-lists/1?page=1&category=Linked%20List&sortBy=submissions"
+  },
+  {
+    "id": 84,
+    "topic": "Linked Lists",
+    "title": "Union and Intersection of LL",
+    "url": "https://www.geeksforgeeks.org/problems/union-of-two-linked-list/1?"
+  },
+  {
+    "id": 85,
+    "topic": "Linked Lists",
+    "title": "Delete without head pointer",
+    "url": "https://www.geeksforgeeks.org/problems/delete-without-head-pointer/1?"
+  },
+  {
+    "id": 86,
+    "topic": "Linked Lists",
+    "title": "Count pairs with given sum",
+    "url": "https://www.geeksforgeeks.org/problems/count-pairs-whose-sum-is-equalto-x/1?page=2&category=Linked%20List&sortBy=submissions"
+  },
+  {
+    "id": 87,
+    "topic": "Linked Lists",
+    "title": "this)",
+    "url": "https://www.geeksforgeeks.org/problems/reverse-a-linked-list-in-groups-ofgiven-size/1?page=1&category=Linked%20List&sortBy=submissions"
+  },
+  {
+    "id": 88,
+    "topic": "Linked Lists",
+    "title": "Detect loop in LL",
+    "url": "https://www.geeksforgeeks.org/problems/detect-loop-in-linked-list/1?"
+  },
+  {
+    "id": 89,
+    "topic": "Linked Lists",
+    "title": "Find length of loop in LL",
+    "url": "https://www.geeksforgeeks.org/problems/find-length-of-loop/1?"
+  },
+  {
+    "id": 90,
+    "topic": "Linked Lists",
+    "title": "Find the starting point of loop",
+    "url": "https://www.geeksforgeeks.org/problems/find-the-first-node-of-loop-inlinked-list--170645/1"
+  },
+  {
+    "id": 91,
+    "topic": "Linked Lists",
+    "title": "Remove the loop",
+    "url": "https://www.geeksforgeeks.org/problems/remove-loop-in-linked-list/1?"
+  },
+  {
+    "id": 92,
+    "topic": "Linked Lists",
+    "title": "Sort 0s, 1s, 2s in LL",
+    "url": "https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2ssort-it/1?page=1&category=Linked%20List&sortBy=submissions"
+  },
+  {
+    "id": 93,
+    "topic": "Linked Lists",
+    "title": "Pairwise swap elements",
+    "url": "https://www.geeksforgeeks.org/problems/pairwise-swap-elements-of-alinked-list-by-swapping-data/1?page=2&category=Linked%"
+  },
+  {
+    "id": 94,
+    "topic": "Linked Lists",
+    "title": "Sorting, Merging & Related",
+    "url": "https://www.geeksforgeeks.org/problems/merge-two-sorted-linked-lists/1?"
+  },
+  {
+    "id": 95,
+    "topic": "Linked Lists",
+    "title": "Merge sort in LL",
+    "url": "https://www.geeksforgeeks.org/problems/sort-a-linked-list/1?"
+  },
+  {
+    "id": 96,
+    "topic": "Linked Lists",
+    "title": "Quick sort in LL",
+    "url": "https://www.geeksforgeeks.org/problems/quick-sort-on-linked-list/1?"
+  },
+  {
+    "id": 97,
+    "topic": "Linked Lists",
+    "title": "Remove occurence of duplicates in sorted & unsorted LL",
+    "url": "https://www.geeksforgeeks.org/problems/remove-duplicate-element-fromsorted-linked-list/1?page=1&category=Linked%"
+  },
+  {
+    "id": 98,
+    "topic": "Linked Lists",
+    "title": "Seggregate even and odd nodes in LL",
+    "url": "https://practice.geeksforgeeks.org/problems/segregate-even-and-oddnodes-in-a-linked-list5035/1"
+  },
+  {
+    "id": 99,
+    "topic": "Linked Lists",
+    "title": "Add 1 to a number represented as LL",
+    "url": "https://practice.geeksforgeeks.org/problems/add-1-to-a-numberrepresented-as-linked-list/1"
+  },
+  {
+    "id": 100,
+    "topic": "Linked Lists",
+    "title": "Add 2 numbers represented as LL",
+    "url": "https://practice.geeksforgeeks.org/problems/add-two-numbers-representedby-linked-lists/1"
+  },
+  {
+    "id": 101,
+    "topic": "Linked Lists",
+    "title": "Subtraction on LL",
+    "url": "https://www.geeksforgeeks.org/problems/subtraction-in-linked-list/1?"
+  },
+  {
+    "id": 102,
+    "topic": "Linked Lists",
+    "title": "Rotate LL",
+    "url": "https://www.geeksforgeeks.org/problems/reorder-list/1?"
+  },
+  {
+    "id": 103,
+    "topic": "Linked Lists",
+    "title": "Flattening a LL",
+    "url": "https://www.geeksforgeeks.org/problems/flattening-a-linked-list--170645/1?"
+  },
+  {
+    "id": 104,
+    "topic": "Linked Lists",
+    "title": "Delete nodes having greater value on right",
+    "url": "https://practice.geeksforgeeks.org/problems/delete-nodes-having-greatervalue-on-right/1"
+  },
+  {
+    "id": 105,
+    "topic": "Linked Lists",
+    "title": "Delete N nodes after M nodes",
+    "url": "https://www.geeksforgeeks.org/problems/delete-n-nodes-after-m-nodes-ofa-linked-list/1?page=3&category=Linked%20List&sortBy=submissions"
+  },
+  {
+    "id": 106,
+    "topic": "Linked Lists",
+    "title": "Clone a LL",
+    "url": "https://www.geeksforgeeks.org/problems/clone-a-linked-list-with-next-andrandom-pointer/1?page=1&category=Linked%"
+  },
+  {
+    "id": 107,
+    "topic": "Linked Lists",
+    "title": "Length of longest palindrome in LL",
+    "url": "https://www.geeksforgeeks.org/problems/length-of-longest-palindrome-inlinked-list/1?page=2&category=Linked%"
+  },
+  {
+    "id": 108,
+    "topic": "Linked Lists",
+    "title": "Insert, Delete, Reverse DLL",
+    "url": "https://www.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1?"
+  },
+  {
+    "id": 109,
+    "topic": "Linked Lists",
+    "title": "Pairs with given sum in DLL",
+    "url": "https://www.geeksforgeeks.org/problems/find-pairs-with-given-sum-indoubly-linked-list/1?page=1&category=doubly-linkedlist&difficulty=Easy&sortBy=submissions"
+  },
+  {
+    "id": 110,
+    "topic": "Linked Lists",
+    "title": "What is stack? Leam how to represent the data structure and working of it",
+    "url": "https://www.geeksforgeeks.org/problems/implement-stack-using-array/1?"
+  },
+  {
+    "id": 111,
+    "topic": "Linked Lists",
+    "title": "Implement 2 stack using array",
+    "url": "https://www.geeksforgeeks.org/problems/implement-two-stacks-in-anarray/1?page=1&category=Stack&sortBy=submissions"
+  },
+  {
+    "id": 112,
+    "topic": "Linked Lists",
+    "title": "Check for balanced paranthesis",
+    "url": "https://www.geeksforgeeks.org/problems/parenthesis-checker2744/1?"
+  },
+  {
+    "id": 113,
+    "topic": "Linked Lists",
+    "title": "Get min from stack in O(1) space and time",
+    "url": "https://www.geeksforgeeks.org/problems/get-minimum-element-fromstack/1?page=1&category=Stack&sortBy=submissions"
+  },
+  {
+    "id": 114,
+    "topic": "Linked Lists",
+    "title": "Next greater element",
+    "url": "https://www.geeksforgeeks.org/problems/next-larger-element1587115620/1?page=1&category=Stack&sortBy=submissions"
+  },
+  {
+    "id": 115,
+    "topic": "Linked Lists",
+    "title": "Next greater element II",
+    "url": "https://leetcode.com/problems/next-greater-element-ii/"
+  },
+  {
+    "id": 116,
+    "topic": "Linked Lists",
+    "title": "Next smallest element on left",
+    "url": "https://www.geeksforgeeks.org/problems/help-classmates--141631/1?"
+  },
+  {
+    "id": 117,
+    "topic": "Stacks",
+    "title": "Next smallest element on right",
+    "url": "https://www.codingninjas.com/studio/problems/next-smallerelement_1112581"
+  },
+  {
+    "id": 118,
+    "topic": "Stacks",
+    "title": "and smaller)",
+    "url": "https://www.geeksforgeeks.org/problems/stock-span-problem1587115621/1?page=1&category=Stack&sortBy=submissions"
+  },
+  {
+    "id": 119,
+    "topic": "Stacks",
+    "title": "this can be solved easily)",
+    "url": "https://www.geeksforgeeks.org/problems/maximum-rectangular-area-in-ahistogram-1587115620/1?page=1&category=Stack&sortBy=submissions"
+  },
+  {
+    "id": 120,
+    "topic": "Stacks",
+    "title": "Max rectangle",
+    "url": "https://www.geeksforgeeks.org/problems/max-rectangle/1?"
+  },
+  {
+    "id": 121,
+    "topic": "Stacks",
+    "title": "Infix to postfix",
+    "url": "https://www.geeksforgeeks.org/problems/infix-to-postfix-1587115620/1?"
+  },
+  {
+    "id": 122,
+    "topic": "Stacks",
+    "title": "Evaluation of postfix expression",
+    "url": "https://www.geeksforgeeks.org/problems/evaluation-of-postfixexpression1735/1?page=2&category=Stack&sortBy=submissions"
+  },
+  {
+    "id": 123,
+    "topic": "Stacks",
+    "title": "Prefix to postfix",
+    "url": "https://practice.geeksforgeeks.org/problems/infix-to-postfix-1587115620/1"
+  },
+  {
+    "id": 124,
+    "topic": "Stacks",
+    "title": "Arithmetic expression evaluation",
+    "url": "https://www.codingninjas.com/studio/problems/arithmetic-expressionevaluation_1170517"
+  },
+  {
+    "id": 125,
+    "topic": "Stacks",
+    "title": "Insert at bottom of stack",
+    "url": "https://www.geeksforgeeks.org/problems/insert-an-element-at-the-bottom-ofa-stack/1?page=4&category=Stack&sortBy=submissions"
+  },
+  {
+    "id": 126,
+    "topic": "Stacks",
+    "title": "Reverse a stack",
+    "url": "https://www.geeksforgeeks.org/problems/reverse-a-stack/1?"
+  },
+  {
+    "id": 127,
+    "topic": "Stacks",
+    "title": "Sort stack",
+    "url": "https://www.geeksforgeeks.org/problems/sort-a-stack/1?"
+  },
+  {
+    "id": 128,
+    "topic": "Stacks",
+    "title": "Celebrity problem",
+    "url": "https://www.geeksforgeeks.org/problems/the-celebrity-problem/1?"
+  },
+  {
+    "id": 129,
+    "topic": "Stacks",
+    "title": "Restrictive candy crush",
+    "url": "https://www.geeksforgeeks.org/problems/restrictive-candy-crush--141631/1?"
+  },
+  {
+    "id": 130,
+    "topic": "Stacks",
+    "title": "Count the reversals",
+    "url": "https://www.geeksforgeeks.org/problems/count-the-reversals0401/1?"
+  },
+  {
+    "id": 131,
+    "topic": "Stacks",
+    "title": "What is queue? Learn the basic representation and how its implemented?",
+    "url": "https://www.geeksforgeeks.org/problems/implement-queue-using-array/1?"
+  },
+  {
+    "id": 132,
+    "topic": "Stacks",
+    "title": "Implement queue using linkedlist",
+    "url": "https://www.geeksforgeeks.org/problems/implement-queue-using-linkedlist/1?page=1&category=Queue&sortBy=submissions"
+  },
+  {
+    "id": 133,
+    "topic": "Stacks",
+    "title": "Implement queue using stack",
+    "url": "https://www.geeksforgeeks.org/problems/queue-using-two-stacks/1?"
+  },
+  {
+    "id": 134,
+    "topic": "Stacks",
+    "title": "Implement stack using queue",
+    "url": "https://www.geeksforgeeks.org/problems/stack-using-two-queues/1?"
+  },
+  {
+    "id": 135,
+    "topic": "Stacks",
+    "title": "Reverse a queue",
+    "url": "https://www.geeksforgeeks.org/problems/queue-reversal/1?"
+  },
+  {
+    "id": 136,
+    "topic": "Stacks",
+    "title": "Circular tour",
+    "url": "https://www.geeksforgeeks.org/problems/circular-tour-1587115620/1?"
+  },
+  {
+    "id": 137,
+    "topic": "Stacks",
+    "title": "First non repeating char in stream",
+    "url": "https://www.geeksforgeeks.org/problems/first-non-repeating-character-in-astream1216/1?page=1&category=Queue&sortBy=submissions"
+  },
+  {
+    "id": 138,
+    "topic": "Stacks",
+    "title": "Reverse first k elements in queue",
+    "url": "https://www.geeksforgeeks.org/problems/reverse-first-k-elements-ofqueue/1?page=1&category=Queue&sortBy=submissions"
+  },
+  {
+    "id": 139,
+    "topic": "Stacks",
+    "title": "LRU Cache",
+    "url": "https://www.geeksforgeeks.org/problems/lru-cache/1?"
+  },
+  {
+    "id": 140,
+    "topic": "Stacks",
+    "title": "Minimum cost of ropes",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes1587115620/1?page=1&category=Queue&sortBy=submissions"
+  },
+  {
+    "id": 141,
+    "topic": "Stacks",
+    "title": "Nearly sorted",
+    "url": "https://www.geeksforgeeks.org/problems/nearly-sorted-1587115620/1?"
+  },
+  {
+    "id": 142,
+    "topic": "Stacks",
+    "title": "Maximum sum subarray of size k",
+    "url": "https://www.geeksforgeeks.org/problems/max-sum-subarray-of-sizek5313/1?"
+  },
+  {
+    "id": 143,
+    "topic": "Stacks",
+    "title": "above prob, this will be easy)",
+    "url": "https://www.geeksforgeeks.org/problems/count-distinct-elements-in-everywindow/1?page=1&category=sliding-window&sortBy=submissions"
+  },
+  {
+    "id": 144,
+    "topic": "Stacks",
+    "title": "you did above topics too already",
+    "url": "https://www.geeksforgeeks.org/problems/first-negative-integer-in-everywindow-of-size-k3345/1?page=1&category=slidingwindow&sortBy=submissions"
+  },
+  {
+    "id": 145,
+    "topic": "Stacks",
+    "title": "Maximum of all subarray of size k",
+    "url": "https://www.geeksforgeeks.org/problems/maximum-of-all-subarrays-of-sizek3101/1?page=1&category=sliding-window&sortBy=submissions"
+  },
+  {
+    "id": 146,
+    "topic": "Stacks",
+    "title": "Count substring of length k with k-1 distinct elements",
+    "url": "https://www.geeksforgeeks.org/problems/substrings-of-length-k-with-k-1distinct-elements/1?page=1&category=sliding-window&sortBy=submissions"
+  },
+  {
+    "id": 147,
+    "topic": "Stacks",
+    "title": "Maximum of minimum for every window",
+    "url": "https://www.geeksforgeeks.org/problems/maximum-of-minimum-for-everywindow-size3453/1?page=1&category=sliding-window&sortBy=submissions"
+  },
+  {
+    "id": 148,
+    "topic": "Stacks",
+    "title": "Subarray with given sum",
+    "url": "https://www.geeksforgeeks.org/problems/subarray-with-given-sum1587115621/1?page=1&category=sliding-window&sortBy=submissions"
+  },
+  {
+    "id": 149,
+    "topic": "Stacks",
+    "title": "Subarray with 0 sum",
+    "url": "https://www.geeksforgeeks.org/problems/subarray-with-0-sum1587115621/1?page=1&category=sliding-window&sortBy=submissions"
+  },
+  {
+    "id": 150,
+    "topic": "Stacks",
+    "title": "Smallest window of distinct elements",
+    "url": "https://www.geeksforgeeks.org/problems/smallest-distant-window3132/1?"
+  },
+  {
+    "id": 151,
+    "topic": "Stacks",
+    "title": "Smallest window containing 0,1,2",
+    "url": "https://www.geeksforgeeks.org/problems/smallest-window-containing-0-1and-2--170637/1?page=2&category=sliding-window&sortBy=submissions"
+  },
+  {
+    "id": 152,
+    "topic": "Stacks",
+    "title": "Smallest window in string containing all chars of another string",
+    "url": "https://www.geeksforgeeks.org/problems/smallest-window-in-a-stringcontaining-all-the-characters-of-another-string-1587115621/1?"
+  },
+  {
+    "id": 153,
+    "topic": "Stacks",
+    "title": "Length of longest substring",
+    "url": "https://www.geeksforgeeks.org/problems/length-of-the-longestsubstring3036/1?page=1&category=sliding-window&sortBy=submissions"
+  },
+  {
+    "id": 154,
+    "topic": "Stacks",
+    "title": "Largest subarray of 0s and 1s",
+    "url": "https://www.geeksforgeeks.org/problems/largest-subarray-of-0s-and-1s/1?"
+  },
+  {
+    "id": 155,
+    "topic": "Stacks",
+    "title": "Count of anagram occurence",
+    "url": "https://www.geeksforgeeks.org/problems/count-occurences-ofanagrams5839/1?page=1&category=sliding-window&sortBy=submissions"
+  },
+  {
+    "id": 156,
+    "topic": "Stacks",
+    "title": "Max consecutive ones III",
+    "url": "https://leetcode.com/problems/max-consecutive-ones-iii/"
+  },
+  {
+    "id": 157,
+    "topic": "Stacks",
+    "title": "Fruit into basket",
+    "url": "https://leetcode.com/problems/fruit-into-baskets"
+  },
+  {
+    "id": 158,
+    "topic": "Stacks",
+    "title": "Count number of nice subarrays",
+    "url": "https://leetcode.com/problems/count-number-of-nice-subarrays/"
+  },
+  {
+    "id": 159,
+    "topic": "Stacks",
+    "title": "Longest repeating char replacement",
+    "url": "https://leetcode.com/problems/longest-repeating-character-replacement"
+  },
+  {
+    "id": 160,
+    "topic": "Stacks",
+    "title": "Minimum window substring",
+    "url": "https://leetcode.com/problems/minimum-window-substring/description/"
+  },
+  {
+    "id": 161,
+    "topic": "Stacks",
+    "title": "starting this prob)",
+    "url": "https://leetcode.com/problems/minimum-window-subsequence/"
+  },
+  {
+    "id": 162,
+    "topic": "Stacks",
+    "title": "Subarray with k diff integers",
+    "url": "https://leetcode.com/problems/subarrays-with-k-different-integers/"
+  },
+  {
+    "id": 163,
+    "topic": "Queues",
+    "title": "asked this topic in many interviews",
+    "url": "https://leetcode.com/problems/find-all-anagrams-in-aGeekForGeeks"
+  },
+  {
+    "id": 164,
+    "topic": "Trees",
+    "title": "PreOrder Traversal",
+    "url": "https://www.geeksforgeeks.org/problems/preorder-traversal/1?"
+  },
+  {
+    "id": 165,
+    "topic": "Trees",
+    "title": "InOrder Traversal",
+    "url": "https://www.geeksforgeeks.org/problems/inorder-traversal/1?"
+  },
+  {
+    "id": 166,
+    "topic": "Trees",
+    "title": "PostOrder Traversal",
+    "url": "https://www.geeksforgeeks.org/problems/postorder-traversal/1?"
+  },
+  {
+    "id": 167,
+    "topic": "Trees",
+    "title": "Level Order Traversal",
+    "url": "https://www.geeksforgeeks.org/problems/level-order-traversal/1?"
+  },
+  {
+    "id": 168,
+    "topic": "Trees",
+    "title": "Boundary Traversal",
+    "url": "https://www.geeksforgeeks.org/problems/boundary-traversal-of-binarytree/1?page=1&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 169,
+    "topic": "Trees",
+    "title": "Vertical Traversal",
+    "url": "https://www.geeksforgeeks.org/problems/print-a-binary-tree-in-verticalorder/1?page=1&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 170,
+    "topic": "Trees",
+    "title": "Top View of BT",
+    "url": "https://www.geeksforgeeks.org/problems/top-view-of-binary-tree/1?"
+  },
+  {
+    "id": 171,
+    "topic": "Trees",
+    "title": "Bottom View of BT",
+    "url": "https://www.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1?"
+  },
+  {
+    "id": 172,
+    "topic": "Trees",
+    "title": "Left View of BT",
+    "url": "https://www.geeksforgeeks.org/problems/left-view-of-binary-tree/1?"
+  },
+  {
+    "id": 173,
+    "topic": "Trees",
+    "title": "Right View of BT",
+    "url": "https://www.geeksforgeeks.org/problems/right-view-of-binary-tree/1?"
+  },
+  {
+    "id": 174,
+    "topic": "Trees",
+    "title": "Diagonal Traversal",
+    "url": "https://www.geeksforgeeks.org/problems/diagonal-traversal-of-binarytree/1?page=3&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 175,
+    "topic": "Trees",
+    "title": "Height of the tree",
+    "url": "https://www.geeksforgeeks.org/problems/height-of-binary-tree/1?"
+  },
+  {
+    "id": 176,
+    "topic": "Trees",
+    "title": "Diameter of the tree",
+    "url": "https://www.geeksforgeeks.org/problems/diameter-of-binary-tree/1?"
+  },
+  {
+    "id": 177,
+    "topic": "Trees",
+    "title": "Check if 2 trees are identical",
+    "url": "https://www.geeksforgeeks.org/problems/determine-if-two-trees-areidentical/1?page=1&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 178,
+    "topic": "Trees",
+    "title": "Check if subtree",
+    "url": "https://www.geeksforgeeks.org/problems/check-if-subtree/1?"
+  },
+  {
+    "id": 179,
+    "topic": "Trees",
+    "title": "Check for balanced tree",
+    "url": "https://www.geeksforgeeks.org/problems/check-for-balanced-tree/1?"
+  },
+  {
+    "id": 180,
+    "topic": "Trees",
+    "title": "Lowest common Ancestor in BT",
+    "url": "https://www.geeksforgeeks.org/problems/lowest-common-ancestor-in-abinary-tree/1?page=1&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 181,
+    "topic": "Trees",
+    "title": "Sum tree",
+    "url": "https://www.geeksforgeeks.org/problems/sum-tree/1?"
+  },
+  {
+    "id": 182,
+    "topic": "Trees",
+    "title": "Symmetric tree",
+    "url": "https://www.geeksforgeeks.org/problems/symmetric-tree/1?"
+  },
+  {
+    "id": 183,
+    "topic": "Trees",
+    "title": "Mirror of a tree",
+    "url": "https://www.geeksforgeeks.org/problems/mirror-tree/1?"
+  },
+  {
+    "id": 184,
+    "topic": "Trees",
+    "title": "Check if isomorphic",
+    "url": "https://www.geeksforgeeks.org/problems/check-if-tree-is-isomorphic/1?"
+  },
+  {
+    "id": 185,
+    "topic": "Trees",
+    "title": "Root to leaf paths",
+    "url": "https://www.geeksforgeeks.org/problems/root-to-leaf-paths/1?"
+  },
+  {
+    "id": 186,
+    "topic": "Trees",
+    "title": "Maximum path sum from any node",
+    "url": "https://www.geeksforgeeks.org/problems/maximum-path-sum-from-anynode/1?page=3&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 187,
+    "topic": "Trees",
+    "title": "K Sum Paths",
+    "url": "https://www.geeksforgeeks.org/problems/k-sum-paths/1?"
+  },
+  {
+    "id": 188,
+    "topic": "Trees",
+    "title": "Nodes at given distance",
+    "url": "https://www.geeksforgeeks.org/problems/nodes-at-given-distance-in-binarytree/1?page=3&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 189,
+    "topic": "Trees",
+    "title": "Minimum distance between 2 nodes",
+    "url": "https://www.geeksforgeeks.org/problems/min-distance-between-two-givennodes-of-a-binary-tree/1?page=2&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 190,
+    "topic": "Trees",
+    "title": "Maximum distance between node and ancestor",
+    "url": "https://www.geeksforgeeks.org/problems/maximum-difference-betweennode-and-its-ancestor/1?page=3&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 191,
+    "topic": "Trees",
+    "title": "Min time to burn a tree",
+    "url": "https://www.geeksforgeeks.org/problems/burning-tree/1?"
+  },
+  {
+    "id": 192,
+    "topic": "Trees",
+    "title": "BT)",
+    "url": "https://practice.geeksforgeeks.org/problems/search-a-node-in-bst/1"
+  },
+  {
+    "id": 193,
+    "topic": "Trees",
+    "title": "Find minimum and maximum in BST",
+    "url": "https://www.geeksforgeeks.org/problems/max-and-min-element-in-binarytree/1?page=5&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 194,
+    "topic": "Trees",
+    "title": "have mastered all the above patterns, this should be easy)",
+    "url": "https://www.geeksforgeeks.org/problems/kth-largest-element-in-bst/1?"
+  },
+  {
+    "id": 195,
+    "topic": "Trees",
+    "title": "Check for BST",
+    "url": "https://www.geeksforgeeks.org/problems/check-for-bst/1?"
+  },
+  {
+    "id": 196,
+    "topic": "Trees",
+    "title": "Find the closest element in BST",
+    "url": "https://www.geeksforgeeks.org/problems/find-the-closest-element-in-bst/1?"
+  },
+  {
+    "id": 197,
+    "topic": "Trees",
+    "title": "Count BST nodes in the given range",
+    "url": "https://www.geeksforgeeks.org/problems/count-bst-nodes-that-lie-in-a-givenrange/1?page=3&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 198,
+    "topic": "Trees",
+    "title": "Largest BST in BT",
+    "url": "https://www.geeksforgeeks.org/problems/largest-bst/1?"
+  },
+  {
+    "id": 199,
+    "topic": "Trees",
+    "title": "Lowest Common Ancestor in BST",
+    "url": "https://www.geeksforgeeks.org/problems/lowest-common-ancestor-in-abst/1?page=1&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 200,
+    "topic": "Trees",
+    "title": "Merge two BST",
+    "url": "https://www.geeksforgeeks.org/problems/merge-two-bst-s/1?"
+  },
+  {
+    "id": 201,
+    "topic": "Trees",
+    "title": "Inorder successor and predecessor",
+    "url": "https://www.geeksforgeeks.org/problems/predecessor-and-successor/1?"
+  },
+  {
+    "id": 202,
+    "topic": "Trees",
+    "title": "Populate inorder successor for all nodes",
+    "url": "https://www.geeksforgeeks.org/problems/populate-inorder-successor-for-allnodes/1?page=5&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 203,
+    "topic": "Trees",
+    "title": "BST to greater sum tree",
+    "url": "https://www.geeksforgeeks.org/problems/bst-to-greater-sum-tree/1?"
+  },
+  {
+    "id": 204,
+    "topic": "Trees",
+    "title": "Delete given node from BST",
+    "url": "https://leetcode.com/problems/delete-node-in-a-bst/"
+  },
+  {
+    "id": 205,
+    "topic": "Trees",
+    "title": "Construct from given",
+    "url": "https://www.geeksforgeeks.org/problems/construct-tree-1/1?"
+  },
+  {
+    "id": 206,
+    "topic": "Trees",
+    "title": "Construct Binary Tree from Inorder and Postorder Traversal",
+    "url": "https://leetcode.com/problems/construct-binary-tree-from-inorder-andpostorder-traversal/"
+  },
+  {
+    "id": 207,
+    "topic": "Trees",
+    "title": "Construct BST from given preorder traversal",
+    "url": "https://www.geeksforgeeks.org/problems/construct-tree-from-preordertraversal/1?page=7&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 208,
+    "topic": "Trees",
+    "title": "Construct BT from parent array",
+    "url": "https://www.geeksforgeeks.org/problems/construct-binary-tree-from-parentarray/1?page=5&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 209,
+    "topic": "Trees",
+    "title": "Serialize and deserialize BT",
+    "url": "https://www.geeksforgeeks.org/problems/serialize-and-deserialize-a-binarytree/1?page=4&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 210,
+    "topic": "Trees",
+    "title": "Largest subtree sum in a tree",
+    "url": "https://www.geeksforgeeks.org/problems/largest-subtree-sum-in-a-tree/1?"
+  },
+  {
+    "id": 211,
+    "topic": "Trees",
+    "title": "Maximum sum of non adjacent nodes",
+    "url": "https://www.geeksforgeeks.org/problems/maximum-sum-of-non-adjacentnodes/1?page=3&category=Tree&sortBy=submissions"
+  },
+  {
+    "id": 212,
+    "topic": "Trees",
+    "title": "Duplicate subtree",
+    "url": "https://www.geeksforgeeks.org/problems/duplicate-subtrees/1?"
+  },
+  {
+    "id": 213,
+    "topic": "Trees",
+    "title": "Flatten binary tree to linked list",
+    "url": "https://www.geeksforgeeks.org/problems/flatten-binary-tree-to-linked-list/1?"
+  },
+  {
+    "id": 214,
+    "topic": "Trees",
+    "title": "Permutations of a string",
+    "url": "https://www.geeksforgeeks.org/problems/permutations-of-a-givenstring2041/1?page=1&category=Backtracking&sortBy=submissions"
+  },
+  {
+    "id": 215,
+    "topic": "Trees",
+    "title": "Permutation II",
+    "url": "https://leetcode.com/problems/permutations-ii"
+  },
+  {
+    "id": 216,
+    "topic": "Trees",
+    "title": "Combination Sum I",
+    "url": "https://www.geeksforgeeks.org/problems/combination-sum-1587115620/1?"
+  },
+  {
+    "id": 217,
+    "topic": "Trees",
+    "title": "Combination Sum II",
+    "url": "https://leetcode.com/problems/combination-sum-ii"
+  },
+  {
+    "id": 218,
+    "topic": "Trees",
+    "title": "Combination Sum III",
+    "url": "https://leetcode.com/problems/combination-sum-iii"
+  },
+  {
+    "id": 219,
+    "topic": "Trees",
+    "title": "Rat in a maze",
+    "url": "https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1?"
+  },
+  {
+    "id": 220,
+    "topic": "Trees",
+    "title": "Possible words from phone digits",
+    "url": "https://www.geeksforgeeks.org/problems/possible-words-from-phone-digits1587115620/1?page=1&category=Backtracking&sortBy=submissions"
+  },
+  {
+    "id": 221,
+    "topic": "Trees",
+    "title": "Subsets",
+    "url": "https://www.geeksforgeeks.org/problems/subsets-1613027340/1?"
+  },
+  {
+    "id": 222,
+    "topic": "Trees",
+    "title": "Unique subset",
+    "url": "https://www.geeksforgeeks.org/problems/subsets-1587115621/1?"
+  },
+  {
+    "id": 223,
+    "topic": "Trees",
+    "title": "N Queen problem",
+    "url": "https://www.geeksforgeeks.org/problems/n-queen-problem0315/1?"
+  },
+  {
+    "id": 224,
+    "topic": "Trees",
+    "title": "N Queen II",
+    "url": "https://leetcode.com/problems/n-queens-ii"
+  },
+  {
+    "id": 225,
+    "topic": "Trees",
+    "title": "Permutation with spaces",
+    "url": "https://www.geeksforgeeks.org/problems/permutation-with-spaces3627/1?"
+  },
+  {
+    "id": 226,
+    "topic": "Trees",
+    "title": "Generate parantheses",
+    "url": "https://www.geeksforgeeks.org/problems/generate-all-possibleparentheses/1?page=1&category=Backtracking&sortBy=submissions"
+  },
+  {
+    "id": 227,
+    "topic": "Trees",
+    "title": "Generate IP address",
+    "url": "https://www.geeksforgeeks.org/problems/generate-ip-addresses/1?"
+  },
+  {
+    "id": 228,
+    "topic": "Trees",
+    "title": "Solve the sudoku",
+    "url": "https://www.geeksforgeeks.org/problems/solve-the-sudoku-1587115621/1?"
+  },
+  {
+    "id": 229,
+    "topic": "Trees",
+    "title": "kth permutation",
+    "url": "https://www.geeksforgeeks.org/problems/find-kth-permutation/1?"
+  },
+  {
+    "id": 230,
+    "topic": "Trees",
+    "title": "Word search",
+    "url": "https://www.geeksforgeeks.org/problems/word-search/1?"
+  },
+  {
+    "id": 231,
+    "topic": "Trees",
+    "title": "Palindrome partition of string",
+    "url": "https://www.geeksforgeeks.org/problems/find-all-possible-palindromicpartitions-of-a-string/1?"
+  },
+  {
+    "id": 232,
+    "topic": "Trees",
+    "title": "Decode the string",
+    "url": "https://www.geeksforgeeks.org/problems/decode-the-string2444/1?"
+  },
+  {
+    "id": 233,
+    "topic": "Trees",
+    "title": "Letter case permutation",
+    "url": "https://leetcode.com/problems/letter-case-permutation/"
+  },
+  {
+    "id": 234,
+    "topic": "Trees",
+    "title": "sum string",
+    "url": "https://www.geeksforgeeks.org/problems/sum-string3151/1?"
+  },
+  {
+    "id": 235,
+    "topic": "Trees",
+    "title": "word boggle",
+    "url": "https://www.geeksforgeeks.org/problems/word-boggle4143/1?"
+  },
+  {
+    "id": 236,
+    "topic": "Trees",
+    "title": "Largest number in k swaps",
+    "url": "https://www.geeksforgeeks.org/problems/largest-number-in-k-swaps1587115620/1?page=1&category=Backtracking&sortBy=submissions"
+  },
+  {
+    "id": 237,
+    "topic": "Trees",
+    "title": "Partition array to k subsets",
+    "url": "https://www.geeksforgeeks.org/problems/partition-array-to-k-subsets/1?"
+  },
+  {
+    "id": 238,
+    "topic": "Graphs",
+    "title": "BFS Traversal",
+    "url": "https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1?"
+  },
+  {
+    "id": 239,
+    "topic": "Graphs",
+    "title": "DFS Traversal",
+    "url": "https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1?"
+  },
+  {
+    "id": 240,
+    "topic": "Graphs",
+    "title": "Detect cycle in Directed graph",
+    "url": "https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1?"
+  },
+  {
+    "id": 241,
+    "topic": "Graphs",
+    "title": "Detect cycle in Undirected graph",
+    "url": "https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirectedgraph/1?page=1&category=Graph&sortBy=submissions"
+  },
+  {
+    "id": 242,
+    "topic": "Graphs",
+    "title": "Detect Negative cycle in graph",
+    "url": "https://www.geeksforgeeks.org/problems/negative-weight-cycle3504/1?"
+  },
+  {
+    "id": 243,
+    "topic": "Graphs",
+    "title": "easy)",
+    "url": "https://practice.geeksforgeeks.org/problems/strongly-connected-componenttarjanss-algo-1587115621/1"
+  },
+  {
+    "id": 244,
+    "topic": "Graphs",
+    "title": "Number of Provinces",
+    "url": "https://www.geeksforgeeks.org/problems/number-of-provinces/1?"
+  },
+  {
+    "id": 245,
+    "topic": "Graphs",
+    "title": "Number of Islands",
+    "url": "https://www.geeksforgeeks.org/problems/find-the-number-of-islands/1?"
+  },
+  {
+    "id": 246,
+    "topic": "Graphs",
+    "title": "Number of distinct island",
+    "url": "https://www.geeksforgeeks.org/problems/number-of-distinct-islands/1?"
+  },
+  {
+    "id": 247,
+    "topic": "Graphs",
+    "title": "Number of closed island",
+    "url": "https://www.geeksforgeeks.org/problems/find-number-of-closed-islands/1?"
+  },
+  {
+    "id": 248,
+    "topic": "Graphs",
+    "title": "Bipartite graph",
+    "url": "https://www.geeksforgeeks.org/problems/bipartite-graph/1?"
+  },
+  {
+    "id": 249,
+    "topic": "Graphs",
+    "title": "M-colouring",
+    "url": "https://practice.geeksforgeeks.org/problems/m-coloring-problem1587115620/1"
+  },
+  {
+    "id": 250,
+    "topic": "Graphs",
+    "title": "Find shortest path in UG",
+    "url": "https://www.codingninjas.com/studio/problems/shortest-path-in-anunweighted-graph_981297"
+  },
+  {
+    "id": 251,
+    "topic": "Graphs",
+    "title": "Find shortest path in DAG",
+    "url": "https://www.geeksforgeeks.org/problems/shortest-path-in-undirectedgraph/1?page=1&category=Graph&sortBy=submissions"
+  },
+  {
+    "id": 252,
+    "topic": "Graphs",
+    "title": "Djikstra Algo",
+    "url": "https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1adjacency-matrix/1?page=1&category=Graph&sortBy=submissions"
+  },
+  {
+    "id": 253,
+    "topic": "Graphs",
+    "title": "Step by Knight",
+    "url": "https://www.geeksforgeeks.org/problems/steps-by-knight5927/1?"
+  },
+  {
+    "id": 254,
+    "topic": "Graphs",
+    "title": "Shortest path source to destiny",
+    "url": "https://www.geeksforgeeks.org/problems/shortest-source-to-destinationpath3544/1?page=1&category=Graph&sortBy=submissions"
+  },
+  {
+    "id": 255,
+    "topic": "Graphs",
+    "title": "Find if path exists",
+    "url": "https://www.geeksforgeeks.org/problems/find-whether-path-exist5238/1?"
+  },
+  {
+    "id": 256,
+    "topic": "Graphs",
+    "title": "Covid spread",
+    "url": "https://www.geeksforgeeks.org/problems/covid-spread--141631/1?"
+  },
+  {
+    "id": 257,
+    "topic": "Graphs",
+    "title": "Minimum cost path",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-cost-path3833/1?"
+  },
+  {
+    "id": 258,
+    "topic": "Graphs",
+    "title": "Word ladder I",
+    "url": "https://www.geeksforgeeks.org/problems/word-ladder/1?"
+  },
+  {
+    "id": 259,
+    "topic": "Graphs",
+    "title": "Word ladder II",
+    "url": "https://www.geeksforgeeks.org/problems/word-ladder-ii/1?"
+  },
+  {
+    "id": 260,
+    "topic": "Graphs",
+    "title": "Floyd warshal algo",
+    "url": "https://www.geeksforgeeks.org/problems/implementing-floydwarshall2042/1?page=1&category=Graph&sortBy=submissions"
+  },
+  {
+    "id": 261,
+    "topic": "Graphs",
+    "title": "Bellmanford algo",
+    "url": "https://www.geeksforgeeks.org/problems/distance-from-the-source-bellmanford-algorithm/1?page=2&category=Graph&sortBy=submissions"
+  },
+  {
+    "id": 262,
+    "topic": "Graphs",
+    "title": "Flood fill",
+    "url": "https://www.geeksforgeeks.org/problems/flood-fill-algorithm1856/1?"
+  },
+  {
+    "id": 263,
+    "topic": "Graphs",
+    "title": "Replace O's with X's",
+    "url": "https://www.geeksforgeeks.org/problems/replace-os-with-xs0052/1?"
+  },
+  {
+    "id": 264,
+    "topic": "Graphs",
+    "title": "Unit area of largest region of 1s",
+    "url": "https://www.geeksforgeeks.org/problems/length-of-largest-region-of-1s1587115620/1?page=2&category=Graph&sortBy=submissions"
+  },
+  {
+    "id": 265,
+    "topic": "Graphs",
+    "title": "Rotten Oranges",
+    "url": "https://www.geeksforgeeks.org/problems/rotten-oranges2536/1?"
+  },
+  {
+    "id": 266,
+    "topic": "Graphs",
+    "title": "Topological sort algo",
+    "url": "https://www.geeksforgeeks.org/problems/topological-sort/1?"
+  },
+  {
+    "id": 267,
+    "topic": "Graphs",
+    "title": "Prerequisite tasks",
+    "url": "https://www.geeksforgeeks.org/problems/prerequisite-tasks/1?"
+  },
+  {
+    "id": 268,
+    "topic": "Graphs",
+    "title": "Course schedule I",
+    "url": "https://www.geeksforgeeks.org/problems/course-schedule/1?"
+  },
+  {
+    "id": 269,
+    "topic": "Graphs",
+    "title": "Course schedule II",
+    "url": "https://leetcode.com/problems/course-schedule-ii"
+  },
+  {
+    "id": 270,
+    "topic": "Graphs",
+    "title": "Eventual safe states",
+    "url": "https://www.geeksforgeeks.org/problems/eventual-safe-states/1?"
+  },
+  {
+    "id": 271,
+    "topic": "Graphs",
+    "title": "Alien dictionary",
+    "url": "https://www.geeksforgeeks.org/problems/alien-dictionary/1?"
+  },
+  {
+    "id": 272,
+    "topic": "Graphs",
+    "title": "by yourself)",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1?"
+  },
+  {
+    "id": 273,
+    "topic": "Graphs",
+    "title": "Kruskals algo",
+    "url": "https://www.codingninjas.com/studio/problems/code-kruskal-salgorithm_6320"
+  },
+  {
+    "id": 274,
+    "topic": "Graphs",
+    "title": "Minimum cost to connect cities",
+    "url": "https://leetcode.com/problems/connecting-cities-with-minimum-cost"
+  },
+  {
+    "id": 275,
+    "topic": "Graphs",
+    "title": "Minimum cost to connect all points",
+    "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/"
+  },
+  {
+    "id": 276,
+    "topic": "Graphs",
+    "title": "Optimize water distribution",
+    "url": "https://leetcode.com/problems/optimize-water-distribution-in-a-village"
+  },
+  {
+    "id": 277,
+    "topic": "Graphs",
+    "title": "Networks connected",
+    "url": "https://leetcode.com/problems/number-of-operations-to-make-networkconnected/"
+  },
+  {
+    "id": 278,
+    "topic": "Graphs",
+    "title": "Minimum swaps to sort",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-swaps/1?"
+  },
+  {
+    "id": 279,
+    "topic": "Graphs",
+    "title": "Santa Banta",
+    "url": "https://www.geeksforgeeks.org/problems/santa-banta2814/1?"
+  },
+  {
+    "id": 280,
+    "topic": "Graphs",
+    "title": "Number of pairs",
+    "url": "https://www.geeksforgeeks.org/problems/number-of-pairs-1645358985/1?"
+  },
+  {
+    "id": 281,
+    "topic": "Graphs",
+    "title": "Number of Island II",
+    "url": "https://leetcode.com/problems/number-of-islands-ii/"
+  },
+  {
+    "id": 282,
+    "topic": "Graphs",
+    "title": "Making a large island",
+    "url": "https://leetcode.com/problems/making-a-large-island"
+  },
+  {
+    "id": 283,
+    "topic": "Graphs",
+    "title": "Bridges in graph",
+    "url": "https://www.geeksforgeeks.org/problems/bridge-edge-in-graph/1?"
+  },
+  {
+    "id": 284,
+    "topic": "Graphs",
+    "title": "Articulation point",
+    "url": "https://www.geeksforgeeks.org/problems/articulation-point-1/1?"
+  },
+  {
+    "id": 285,
+    "topic": "Graphs",
+    "title": "Critical connection",
+    "url": "https://www.geeksforgeeks.org/problems/critical-connections/1?"
+  },
+  {
+    "id": 286,
+    "topic": "Graphs",
+    "title": "Kosaraja algo",
+    "url": "https://www.geeksforgeeks.org/problems/strongly-connected-componentskosarajus-algo/1?page=2&category=Graph&sortBy=submissions"
+  },
+  {
+    "id": 287,
+    "topic": "Greedy",
+    "title": "page=2&category=Graph&sortBy=submissions",
+    "url": "https://www.geeksforgeeks.org/problems/word-boggle-ii--141631/1?"
+  },
+  {
+    "id": 288,
+    "topic": "Greedy",
+    "title": "Minimum number of jumps",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-number-of-jumps1587115620/1?page=1&category=Greedy&sortBy=submissions"
+  },
+  {
+    "id": 289,
+    "topic": "Greedy",
+    "title": "Minimum operations",
+    "url": "https://www.geeksforgeeks.org/problems/find-optimum-operation4504/1?"
+  },
+  {
+    "id": 290,
+    "topic": "Greedy",
+    "title": "Minimize the sum of product",
+    "url": "https://www.geeksforgeeks.org/problems/minimize-the-sum-ofproduct1525/1?page=1&category=Greedy&sortBy=submissions"
+  },
+  {
+    "id": 291,
+    "topic": "Greedy",
+    "title": "Largest number possible",
+    "url": "https://www.geeksforgeeks.org/problems/largest-number-possible5028/1?"
+  },
+  {
+    "id": 292,
+    "topic": "Greedy",
+    "title": "Lemonade change",
+    "url": "https://www.geeksforgeeks.org/problems/lemonade-change/1?"
+  },
+  {
+    "id": 293,
+    "topic": "Greedy",
+    "title": "Activity selection prob",
+    "url": "https://www.geeksforgeeks.org/problems/activity-selection-1587115620/1?"
+  },
+  {
+    "id": 294,
+    "topic": "Greedy",
+    "title": "N meetings in a room",
+    "url": "https://www.geeksforgeeks.org/problems/n-meetings-in-one-room1587115620/1?page=1&category=Greedy&sortBy=submissions"
+  },
+  {
+    "id": 295,
+    "topic": "Greedy",
+    "title": "Minimum platforms",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-platforms1587115620/1?page=1&category=Greedy&sortBy=submissions"
+  },
+  {
+    "id": 296,
+    "topic": "Greedy",
+    "title": "Minimize the height",
+    "url": "https://www.geeksforgeeks.org/problems/minimize-the-heights-i/1?"
+  },
+  {
+    "id": 297,
+    "topic": "Greedy",
+    "title": "Minimum number of coins",
+    "url": "https://www.geeksforgeeks.org/problems/-minimum-number-of-coins4426/1?"
+  },
+  {
+    "id": 298,
+    "topic": "Greedy",
+    "title": "Job sequencing prob",
+    "url": "https://www.geeksforgeeks.org/problems/job-sequencing-problem1587115620/1?page=1&category=Greedy&sortBy=submissions"
+  },
+  {
+    "id": 299,
+    "topic": "Greedy",
+    "title": "Fractional knapsack",
+    "url": "https://www.geeksforgeeks.org/problems/fractional-knapsack1587115620/1?page=1&category=Greedy&sortBy=submissions"
+  },
+  {
+    "id": 300,
+    "topic": "Greedy",
+    "title": "Jump game",
+    "url": "https://www.geeksforgeeks.org/problems/jump-game/1?"
+  },
+  {
+    "id": 301,
+    "topic": "Greedy",
+    "title": "Insert interval",
+    "url": "https://leetcode.com/problems/insert-interval/"
+  },
+  {
+    "id": 302,
+    "topic": "Greedy",
+    "title": "Non-overlapping intervals",
+    "url": "https://leetcode.com/problems/non-overlapping-intervals/"
+  },
+  {
+    "id": 303,
+    "topic": "Greedy",
+    "title": "Minimum cost of ropes",
+    "url": "https://practice.geeksforgeeks.org/problems/minimum-cost-of-ropes1587115620/1"
+  },
+  {
+    "id": 304,
+    "topic": "Greedy",
+    "title": "Partition labels",
+    "url": "https://leetcode.com/problems/partition-labels/"
+  },
+  {
+    "id": 305,
+    "topic": "Greedy",
+    "title": "Maximum length chain",
+    "url": "https://www.geeksforgeeks.org/problems/max-length-chain/1?"
+  },
+  {
+    "id": 306,
+    "topic": "Greedy",
+    "title": "Valid parantheses - Minimum",
+    "url": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/"
+  },
+  {
+    "id": 307,
+    "topic": "Greedy",
+    "title": "Shortest job first",
+    "url": "https://practice.geeksforgeeks.org/problems/shortest-job-first/1"
+  },
+  {
+    "id": 308,
+    "topic": "Greedy",
+    "title": "Least recently used",
+    "url": "https://practice.geeksforgeeks.org/problems/lru-cache/1?"
+  },
+  {
+    "id": 309,
+    "topic": "Dynamic Programming",
+    "title": "Count num of hops",
+    "url": "https://www.geeksforgeeks.org/problems/count-number-of-hops1587115620/1?page=2&category=Dynamic%"
+  },
+  {
+    "id": 310,
+    "topic": "Dynamic Programming",
+    "title": "Count way to reach nth stair",
+    "url": "https://www.geeksforgeeks.org/problems/count-ways-to-reach-the-nth-stair1587115620/1?page=2&category=Dynamic%"
+  },
+  {
+    "id": 311,
+    "topic": "Dynamic Programming",
+    "title": "Count way to reach nth stair",
+    "url": "https://www.geeksforgeeks.org/problems/count-ways-to-nth-stairorder-doesnot-matter5639/1?page=4&category=Dynamic%"
+  },
+  {
+    "id": 312,
+    "topic": "Dynamic Programming",
+    "title": "House robber",
+    "url": "https://leetcode.com/problems/house-robber/"
+  },
+  {
+    "id": 313,
+    "topic": "Dynamic Programming",
+    "title": "House robber II",
+    "url": "https://leetcode.com/problems/house-robber-ii/"
+  },
+  {
+    "id": 314,
+    "topic": "Dynamic Programming",
+    "title": "Count paths in grid",
+    "url": "https://www.geeksforgeeks.org/problems/count-the-paths4332/1?"
+  },
+  {
+    "id": 315,
+    "topic": "Dynamic Programming",
+    "title": "Unique paths II",
+    "url": "https://leetcode.com/problems/unique-paths-ii/"
+  },
+  {
+    "id": 316,
+    "topic": "Dynamic Programming",
+    "title": "Count all possible paths with condition",
+    "url": "https://www.geeksforgeeks.org/problems/count-all-possible-paths-from-topleft-to-bottom-right3011/1?page=3&category=Dynamic%"
+  },
+  {
+    "id": 317,
+    "topic": "Dynamic Programming",
+    "title": "Minimum path sum",
+    "url": "https://leetcode.com/problems/minimum-path-sum/"
+  },
+  {
+    "id": 318,
+    "topic": "Dynamic Programming",
+    "title": "Max path sum",
+    "url": "https://www.geeksforgeeks.org/problems/path-in-matrix3805/1?"
+  },
+  {
+    "id": 319,
+    "topic": "Dynamic Programming",
+    "title": "Triangle minimum path sum",
+    "url": "https://leetcode.com/problems/triangle/"
+  },
+  {
+    "id": 320,
+    "topic": "Dynamic Programming",
+    "title": "Number of paths with k coins",
+    "url": "https://www.geeksforgeeks.org/problems/number-of-paths-in-a-matrix-withk-coins2728/1?page=7&category=Dynamic%"
+  },
+  {
+    "id": 321,
+    "topic": "Dynamic Programming",
+    "title": "Minimum/Maximum falling path sum",
+    "url": "https://leetcode.com/problems/minimum-falling-path-sum"
+  },
+  {
+    "id": 322,
+    "topic": "Dynamic Programming",
+    "title": "Minimum falling path sum II",
+    "url": "https://leetcode.com/problems/minimum-falling-path-sum-ii"
+  },
+  {
+    "id": 323,
+    "topic": "Dynamic Programming",
+    "title": "Subset sum problem",
+    "url": "https://www.geeksforgeeks.org/problems/subset-sum-problem1611555638/1?page=1&category=Dynamic%"
+  },
+  {
+    "id": 324,
+    "topic": "Dynamic Programming",
+    "title": "Count subset with given sum k",
+    "url": "https://www.geeksforgeeks.org/problems/perfect-sum-problem5633/1?"
+  },
+  {
+    "id": 325,
+    "topic": "Dynamic Programming",
+    "title": "Partition equal subset sum",
+    "url": "https://www.geeksforgeeks.org/problems/subset-sum-problem2014/1?"
+  },
+  {
+    "id": 326,
+    "topic": "Dynamic Programming",
+    "title": "Minimum sum partition",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-sum-partition3317/1?"
+  },
+  {
+    "id": 327,
+    "topic": "Dynamic Programming",
+    "title": "0-1 Knapsack",
+    "url": "https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1?"
+  },
+  {
+    "id": 328,
+    "topic": "Dynamic Programming",
+    "title": "Maximum non adjacent subsequence",
+    "url": "https://www.geeksforgeeks.org/problems/max-sum-withoutadjacents2430/1?page=3&category=Dynamic%"
+  },
+  {
+    "id": 329,
+    "topic": "Dynamic Programming",
+    "title": "Coin change",
+    "url": "https://www.geeksforgeeks.org/problems/coin-change2448/1?"
+  },
+  {
+    "id": 330,
+    "topic": "Dynamic Programming",
+    "title": "Minimum number of coins",
+    "url": "https://www.geeksforgeeks.org/problems/number-of-coins1824/1?"
+  },
+  {
+    "id": 331,
+    "topic": "Dynamic Programming",
+    "title": "Rod cutting",
+    "url": "https://www.geeksforgeeks.org/problems/rod-cutting0840/1?"
+  },
+  {
+    "id": 332,
+    "topic": "Dynamic Programming",
+    "title": "Target sum",
+    "url": "https://leetcode.com/problems/target-sum"
+  },
+  {
+    "id": 333,
+    "topic": "Dynamic Programming",
+    "title": "Knapsack with duplication items",
+    "url": "https://www.geeksforgeeks.org/problems/knapsack-with-duplicateitems4201/1?page=2&category=Dynamic%"
+  },
+  {
+    "id": 334,
+    "topic": "Dynamic Programming",
+    "title": "Longest increasing subsequence",
+    "url": "https://leetcode.com/problems/longest-increasing-subsequence/"
+  },
+  {
+    "id": 335,
+    "topic": "Dynamic Programming",
+    "title": "subsequence, so try on own",
+    "url": "https://leetcode.com/problems/largest-divisible-subset/"
+  },
+  {
+    "id": 336,
+    "topic": "Dynamic Programming",
+    "title": "Longest string chain",
+    "url": "https://leetcode.com/problems/longest-string-chain/"
+  },
+  {
+    "id": 337,
+    "topic": "Dynamic Programming",
+    "title": "Num of longest increasing subsequence",
+    "url": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/"
+  },
+  {
+    "id": 338,
+    "topic": "Dynamic Programming",
+    "title": "solved by yourself)",
+    "url": "https://www.geeksforgeeks.org/problems/longest-common-subsequence1587115620/1?page=1&category=Dynamic%"
+  },
+  {
+    "id": 339,
+    "topic": "Dynamic Programming",
+    "title": "Print Longest common subsequence",
+    "url": "https://www.geeksforgeeks.org/problems/print-all-lcs-sequences3413/1?"
+  },
+  {
+    "id": 340,
+    "topic": "Dynamic Programming",
+    "title": "Longest palindromic subsequence",
+    "url": "https://leetcode.com/problems/longest-palindromic-subsequence"
+  },
+  {
+    "id": 341,
+    "topic": "Dynamic Programming",
+    "title": "Form a palindrome with minimum insertions",
+    "url": "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-stringpalindrome"
+  },
+  {
+    "id": 342,
+    "topic": "Dynamic Programming",
+    "title": "Min num of deletions and insertions to make string s1 equal to s2",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-number-of-deletionsand-insertions0209/1?page=4&category=Dynamic%"
+  },
+  {
+    "id": 343,
+    "topic": "Dynamic Programming",
+    "title": "Shortest common supersequence",
+    "url": "https://www.geeksforgeeks.org/problems/shortest-commonsupersequence0322/1?page=2&category=Dynamic%"
+  },
+  {
+    "id": 344,
+    "topic": "Dynamic Programming",
+    "title": "Longest common substring/subarray",
+    "url": "https://www.geeksforgeeks.org/problems/longest-common-substring1452/1?"
+  },
+  {
+    "id": 345,
+    "topic": "Dynamic Programming",
+    "title": "Longest palindromic substring",
+    "url": "https://www.geeksforgeeks.org/problems/longest-palindrome-in-astring3411/1?page=1&category=Dynamic%"
+  },
+  {
+    "id": 346,
+    "topic": "Dynamic Programming",
+    "title": "Longest repeating subsequence",
+    "url": "https://www.geeksforgeeks.org/problems/longest-repeatingsubsequence2004/1?page=2&category=Dynamic%"
+  },
+  {
+    "id": 347,
+    "topic": "Dynamic Programming",
+    "title": "Edit distance",
+    "url": "https://www.geeksforgeeks.org/problems/edit-distance3702/1?"
+  },
+  {
+    "id": 348,
+    "topic": "Dynamic Programming",
+    "title": "Distinct occurence",
+    "url": "https://www.geeksforgeeks.org/problems/distinct-occurrences/1?"
+  },
+  {
+    "id": 349,
+    "topic": "Dynamic Programming",
+    "title": "Wildcard pattern matching",
+    "url": "https://www.geeksforgeeks.org/problems/wildcard-pattern-matching/1?"
+  },
+  {
+    "id": 350,
+    "topic": "Dynamic Programming",
+    "title": "Longest valid parentheses",
+    "url": "https://www.geeksforgeeks.org/problems/longest-valid-parentheses5657/1?"
+  },
+  {
+    "id": 351,
+    "topic": "Dynamic Programming",
+    "title": "Word break",
+    "url": "https://www.geeksforgeeks.org/problems/word-break1352/1?"
+  },
+  {
+    "id": 352,
+    "topic": "Dynamic Programming",
+    "title": "Word break II",
+    "url": "https://www.geeksforgeeks.org/problems/word-break-part-23249/1?"
+  },
+  {
+    "id": 353,
+    "topic": "Dynamic Programming",
+    "title": "Word wrap",
+    "url": "https://www.geeksforgeeks.org/problems/word-wrap1646/1?"
+  },
+  {
+    "id": 354,
+    "topic": "Dynamic Programming",
+    "title": "Interleaved strings",
+    "url": "https://www.geeksforgeeks.org/problems/interleaved-strings/1?"
+  },
+  {
+    "id": 355,
+    "topic": "Dynamic Programming",
+    "title": "Best time to buy and sell stock",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"
+  },
+  {
+    "id": 356,
+    "topic": "Dynamic Programming",
+    "title": "Best time to buy and sell stock II(Once you solve the above prob, all probs in this pattern are extended",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/"
+  },
+  {
+    "id": 357,
+    "topic": "Dynamic Programming",
+    "title": "Best time to buy and sell stock III",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/"
+  },
+  {
+    "id": 358,
+    "topic": "Dynamic Programming",
+    "title": "Best time to buy and sell stock IV",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/"
+  },
+  {
+    "id": 359,
+    "topic": "Dynamic Programming",
+    "title": "Best time to buy and sell stock with cooldown",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-withcooldown/"
+  },
+  {
+    "id": 360,
+    "topic": "Dynamic Programming",
+    "title": "Best time to buy and sell stock with transaction fee",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-withtransaction-fee/"
+  },
+  {
+    "id": 361,
+    "topic": "Dynamic Programming",
+    "title": "solve all)",
+    "url": "https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1?"
+  },
+  {
+    "id": 362,
+    "topic": "Dynamic Programming",
+    "title": "Minimum cost to cut stick",
+    "url": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/"
+  },
+  {
+    "id": 363,
+    "topic": "Dynamic Programming",
+    "title": "Burst balloons",
+    "url": "https://www.geeksforgeeks.org/problems/burst-balloons/1?"
+  },
+  {
+    "id": 364,
+    "topic": "Dynamic Programming",
+    "title": "Boolean Parenthesization",
+    "url": "https://www.geeksforgeeks.org/problems/boolean-parenthesization5610/1?"
+  },
+  {
+    "id": 365,
+    "topic": "Dynamic Programming",
+    "title": "Palindrom partitioning",
+    "url": "https://www.geeksforgeeks.org/problems/palindromic-patitioning4845/1?"
+  },
+  {
+    "id": 366,
+    "topic": "Dynamic Programming",
+    "title": "Partition array for max sum",
+    "url": "https://leetcode.com/problems/partition-array-for-maximum-sum/"
+  },
+  {
+    "id": 367,
+    "topic": "Dynamic Programming",
+    "title": "Count square submatrices",
+    "url": "https://leetcode.com/problems/count-square-submatrices-with-all-ones/"
+  },
+  {
+    "id": 368,
+    "topic": "Heaps",
+    "title": "Convert min heap to max heap",
+    "url": "https://www.geeksforgeeks.org/problems/convert-min-heap-to-max-heap1666385109/1"
+  },
+  {
+    "id": 369,
+    "topic": "Heaps",
+    "title": "kth largest in array",
+    "url": "https://www.geeksforgeeks.org/problems/k-largest-elements4206/1?"
+  },
+  {
+    "id": 370,
+    "topic": "Heaps",
+    "title": "Top k frequent elements",
+    "url": "https://leetcode.com/problems/top-k-frequent-elements/"
+  },
+  {
+    "id": 371,
+    "topic": "Heaps",
+    "title": "Top k frequent words",
+    "url": "https://leetcode.com/problems/top-k-frequent-words"
+  },
+  {
+    "id": 372,
+    "topic": "Heaps",
+    "title": "Frequency sort",
+    "url": "https://leetcode.com/problems/sort-characters-by-frequency/"
+  },
+  {
+    "id": 373,
+    "topic": "Heaps",
+    "title": "kth largest num in streams",
+    "url": "https://www.geeksforgeeks.org/problems/kth-largest-element-in-astream2220/1?page=1&category=Heap&sortBy=submissions"
+  },
+  {
+    "id": 374,
+    "topic": "Heaps",
+    "title": "Reorganize string",
+    "url": "https://leetcode.com/problems/reorganize-string/"
+  },
+  {
+    "id": 375,
+    "topic": "Heaps",
+    "title": "Reorganize string k distance apart",
+    "url": "https://leetcode.com/problems/rearrange-string-k-distance-apart"
+  },
+  {
+    "id": 376,
+    "topic": "Heaps",
+    "title": "kth smallest sum of matrix",
+    "url": "https://leetcode.com/problems/find-the-kth-smallest-sum-of-a-matrix-withsorted-rows/"
+  },
+  {
+    "id": 377,
+    "topic": "Heaps",
+    "title": "Merge k sorted array",
+    "url": "https://practice.geeksforgeeks.org/problems/merge-k-sorted-arrays/1"
+  },
+  {
+    "id": 378,
+    "topic": "Heaps",
+    "title": "k pairs with smallest sum",
+    "url": "https://leetcode.com/problems/find-k-pairs-with-smallest-sums/"
+  },
+  {
+    "id": 379,
+    "topic": "Heaps",
+    "title": "k smallest nums in M sorted list",
+    "url": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/"
+  },
+  {
+    "id": 380,
+    "topic": "Heaps",
+    "title": "Find median from data stream",
+    "url": "https://www.geeksforgeeks.org/problems/find-median-in-a-stream1587115620/1?page=1&category=Heap&sortBy=submissions"
+  },
+  {
+    "id": 381,
+    "topic": "Heaps",
+    "title": "Sliding window median",
+    "url": "https://leetcode.com/problems/sliding-window-median/"
+  },
+  {
+    "id": 382,
+    "topic": "Heaps",
+    "title": "Maximum capital/IPO",
+    "url": "https://leetcode.com/problems/ipo/"
+  },
+  {
+    "id": 383,
+    "topic": "Heaps",
+    "title": "Meeting room II",
+    "url": "https://leetcode.com/problems/meeting-rooms-ii"
+  },
+  {
+    "id": 384,
+    "topic": "Heaps",
+    "title": "Minimum cost to hire k workers",
+    "url": "https://leetcode.com/problems/minimum-cost-to-hire-k-workers/"
+  },
+  {
+    "id": 385,
+    "topic": "Heaps",
+    "title": "Minimum num of CPU",
+    "url": "https://leetcode.com/problems/task-scheduler/"
+  },
+  {
+    "id": 386,
+    "topic": "Heaps",
+    "title": "Minimum num of refueling stops",
+    "url": "https://leetcode.com/problems/minimum-number-of-refueling-stops/"
+  },
+  {
+    "id": 387,
+    "topic": "Tries",
+    "title": "Implement Trie from scratch",
+    "url": "https://www.codingninjas.com/studio/problems/implement-trie_631356"
+  },
+  {
+    "id": 388,
+    "topic": "Tries",
+    "title": "Word break",
+    "url": "https://www.geeksforgeeks.org/problems/word-break-trie--141631/1?"
+  },
+  {
+    "id": 389,
+    "topic": "Tries",
+    "title": "Longest string with all prefixes",
+    "url": "https://leetcode.com/problems/longest-common-prefix/"
+  },
+  {
+    "id": 390,
+    "topic": "Tries",
+    "title": "Maximum XOR of two numbers in array",
+    "url": "https://www.geeksforgeeks.org/problems/maximum-xor-of-two-numbers-inan-array/1?"
+  },
+  {
+    "id": 391,
+    "topic": "Tries",
+    "title": "Unique rows in boolean matrix",
+    "url": "https://www.geeksforgeeks.org/problems/unique-rows-in-boolean-matrix/1?"
+  },
+  {
+    "id": 392,
+    "topic": "Tries",
+    "title": "Prefix match with other strings",
+    "url": "https://www.geeksforgeeks.org/problems/prefix-match-with-other-strings/1"
+  },
+  {
+    "id": 393,
+    "topic": "Tries",
+    "title": "Implement Atoi",
+    "url": "https://www.geeksforgeeks.org/problems/implement-atoi/1"
+  },
+  {
+    "id": 394,
+    "topic": "Tries",
+    "title": "Count and say",
+    "url": "https://leetcode.com/problems/count-and-say/"
+  },
+  {
+    "id": 395,
+    "topic": "Tries",
+    "title": "Rabin karp algo",
+    "url": "https://practice.geeksforgeeks.org/problems/search-pattern-rabin-karpalgorithm--141631/1"
+  },
+  {
+    "id": 396,
+    "topic": "Tries",
+    "title": "Boyer moor algo",
+    "url": "https://www.codingninjas.com/studio/problems/boyer-moore-algorithm-forpattern-searching_1115634"
+  },
+  {
+    "id": 397,
+    "topic": "Tries",
+    "title": "KMP algo",
+    "url": "https://practice.geeksforgeeks.org/problems/longest-prefix-suffix2527/1"
+  },
+  {
+    "id": 398,
+    "topic": "Tries",
+    "title": "Longest happy prefix",
+    "url": "https://www.geeksforgeeks.org/longest-prefix-also-suffix/"
+  },
+  {
+    "id": 399,
+    "topic": "Tries",
+    "title": "Remove all adjacent duplicates",
+    "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/"
+  },
+  {
+    "id": 400,
+    "topic": "Tries",
+    "title": "Hashing in strings",
+    "url": "https://www.geeksforgeeks.org/practice-problems-on-hashing/"
+  },
+  {
+    "id": 401,
+    "topic": "Tries",
+    "title": "Print all anagrams",
+    "url": "https://leetcode.com/problems/group-anagrams/"
+  },
+  {
+    "id": 402,
+    "topic": "Tries",
+    "title": "Z - Function",
+    "url": "https://practice.geeksforgeeks.org/problems/search-pattern-z-algorithm-141631/1"
+  },
+  {
+    "id": 403,
+    "topic": "Tries",
+    "title": "Circle of strings",
+    "url": "https://www.geeksforgeeks.org/problems/circle-of-strings4530/1"
+  },
+  {
+    "id": 404,
+    "topic": "Tries",
+    "title": "Roman numerals to decimals",
+    "url": "https://www.geeksforgeeks.org/problems/roman-number-to-integer3201/1?"
+  },
+  {
+    "id": 405,
+    "topic": "Basic Mathematics",
+    "title": "Find last digit in a number",
+    "url": "https://www.geeksforgeeks.org/problems/find-last-digit-of-ab-for-large-numbers1936/1"
+  },
+  {
+    "id": 406,
+    "topic": "Basic Mathematics",
+    "title": "Print all divisors of a number",
+    "url": "https://www.codingninjas.com/studio/problems/print-all-divisors-of-a-number_1164188"
+  },
+  {
+    "id": 407,
+    "topic": "Arrays",
+    "title": "Find minimum and maximum element",
+    "url": "https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1"
+  },
+  {
+    "id": 408,
+    "topic": "Arrays",
+    "title": "Search an element in an array",
+    "url": "https://www.geeksforgeeks.org/problems/search-an-element-in-an-array-1587115621/1"
+  },
+  {
+    "id": 409,
+    "topic": "Arrays",
+    "title": "Sort an array of 0s, 1s and 2s",
+    "url": "https://www.geeksforgeeks.org/problems/sort-an-array-of-0s-1s-and-2s4231/1"
+  },
+  {
+    "id": 410,
+    "topic": "Arrays",
+    "title": "Check if two arrays are equal",
+    "url": "https://www.geeksforgeeks.org/problems/check-if-two-arrays-are-equal-or-not3847/1"
+  },
+  {
+    "id": 411,
+    "topic": "Arrays",
+    "title": "Rotate the array by 1",
+    "url": "https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1"
+  },
+  {
+    "id": 412,
+    "topic": "Arrays",
+    "title": "Array subset of another array",
+    "url": "https://www.geeksforgeeks.org/problems/array-subset-of-another-array2317/1"
+  },
+  {
+    "id": 413,
+    "topic": "Arrays",
+    "title": "Count frequency of array elements",
+    "url": "https://practice.geeksforgeeks.org/problems/frequency-of-array-elements-1587115620/1"
+  },
+  {
+    "id": 414,
+    "topic": "Two Pointers",
+    "title": "3 Sum",
+    "url": "https://www.geeksforgeeks.org/problems/triplet-sum-in-array-1587115621/1"
+  },
+  {
+    "id": 415,
+    "topic": "Two Pointers",
+    "title": "Remove duplicates from sorted array",
+    "url": "https://www.geeksforgeeks.org/problems/remove-duplicate-elements-from-sorted-array/1"
+  },
+  {
+    "id": 416,
+    "topic": "Two Pointers",
+    "title": "Kth element of two sorted arrays",
+    "url": "https://www.geeksforgeeks.org/problems/k-th-element-of-two-sorted-array1317/1"
+  },
+  {
+    "id": 417,
+    "topic": "Two Pointers",
+    "title": "Longest subarray with sum K",
+    "url": "https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1"
+  },
+  {
+    "id": 418,
+    "topic": "Two Pointers",
+    "title": "Trapping rain water",
+    "url": "https://www.geeksforgeeks.org/problems/trapping-rain-water-1587115621/1"
+  },
+  {
+    "id": 419,
+    "topic": "Linked List",
+    "title": "Check if linked list is palindrome",
+    "url": "https://www.geeksforgeeks.org/problems/check-if-linked-list-is-pallindrome/1"
+  },
+  {
+    "id": 420,
+    "topic": "Sliding Window",
+    "title": "Maximum sum subarray of size K",
+    "url": "https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1"
+  },
+  {
+    "id": 421,
+    "topic": "Sliding Window",
+    "title": "Count distinct elements in every window",
+    "url": "https://www.geeksforgeeks.org/problems/count-distinct-elements-in-every-window/1"
+  },
+  {
+    "id": 422,
+    "topic": "Sliding Window",
+    "title": "First negative integer in every window",
+    "url": "https://www.geeksforgeeks.org/problems/first-negative-integer-in-every-window-of-size-k3345/1"
+  },
+  {
+    "id": 423,
+    "topic": "Sliding Window",
+    "title": "Maximum of all subarrays of size K",
+    "url": "https://www.geeksforgeeks.org/problems/maximum-of-all-subarrays-of-size-k3101/1"
+  },
+  {
+    "id": 424,
+    "topic": "Queue",
+    "title": "First non-repeating character in a stream",
+    "url": "https://www.geeksforgeeks.org/problems/first-non-repeating-character-in-a-stream1216/1"
+  },
+  {
+    "id": 425,
+    "topic": "Queue",
+    "title": "Reverse first K elements in queue",
+    "url": "https://www.geeksforgeeks.org/problems/reverse-first-k-elements-of-queue/1"
+  },
+  {
+    "id": 426,
+    "topic": "Queue",
+    "title": "Minimum cost of ropes",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1"
+  },
+  {
+    "id": 427,
+    "topic": "Recursion & Backtracking",
+    "title": "Permutations of a string",
+    "url": "https://www.geeksforgeeks.org/problems/permutations-of-a-given-string2041/1"
+  },
+  {
+    "id": 428,
+    "topic": "Recursion & Backtracking",
+    "title": "Possible words from phone digits",
+    "url": "https://www.geeksforgeeks.org/problems/possible-words-from-phone-digits-1587115620/1"
+  },
+  {
+    "id": 429,
+    "topic": "Greedy",
+    "title": "N meetings in one room",
+    "url": "https://www.geeksforgeeks.org/problems/n-meetings-in-one-room-1587115620/1"
+  },
+  {
+    "id": 430,
+    "topic": "Greedy",
+    "title": "Minimum platforms",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-platforms-1587115620/1"
+  },
+  {
+    "id": 431,
+    "topic": "Greedy",
+    "title": "Job sequencing problem",
+    "url": "https://www.geeksforgeeks.org/problems/job-sequencing-problem-1587115620/1"
+  },
+  {
+    "id": 432,
+    "topic": "Greedy",
+    "title": "Fractional knapsack",
+    "url": "https://www.geeksforgeeks.org/problems/fractional-knapsack-1587115620/1"
+  },
+  {
+    "id": 433,
+    "topic": "Dynamic Programming",
+    "title": "Count number of hops",
+    "url": "https://www.geeksforgeeks.org/problems/count-number-of-hops-1587115620/1"
+  },
+  {
+    "id": 434,
+    "topic": "Dynamic Programming",
+    "title": "Count ways to reach nth stair",
+    "url": "https://www.geeksforgeeks.org/problems/count-ways-to-reach-the-nth-stair-1587115620/1"
+  },
+  {
+    "id": 435,
+    "topic": "Dynamic Programming",
+    "title": "Subset sum problem",
+    "url": "https://www.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1"
+  },
+  {
+    "id": 436,
+    "topic": "Basic Mathematics",
+    "title": "Find repeating number in array",
+    "url": "https://www.geeksforgeeks.org/problems/find-duplicates-in-an-array/1"
+  }
+]
