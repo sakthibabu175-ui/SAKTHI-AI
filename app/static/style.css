@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f3ff;
+  color: #292344;
+  line-height: 1.6;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 16px 5%;
+  background: #ffffff;
+  box-shadow: 0 3px 15px #29234412;
+}
+
+nav a {
+  color: #6045c5;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main, section {
+  padding: 28px 6%;
+}
+
+h1, h2, h3 {
+  color: #39276e;
+}
+
+h1 {
+  font-size: clamp(30px, 5vw, 52px);
+  line-height: 1.15;
+}
+
+button {
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 20px;
+  background: #7654d6;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5637b5;
+}
+
+article, .lesson-card {
+  margin: 16px 0;
+  padding: 20px;
+  border: 1px solid #e6defe;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 5px 18px #4a348410;
+}
+
+pre {
+  overflow-x: auto;
+  padding: 15px;
+  border-radius: 10px;
+  background: #211b35;
+  color: #f1eaff;
+  white-space: pre-wrap;
+}
+
+label {
+  cursor: pointer;
+}
+
+input[type="radio"], input[type="checkbox"] {
+  accent-color: #7654d6;
+}
+
+#quiz-result {
+  font-weight: bold;
+  color: #5637b5;
+  font-size: 20px;
+}
+
+@media (max-width: 600px) {
+  nav {
+    gap: 12px;
+    padding: 14px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
+  main, section {
+    padding: 20px 16px;
+  }
+}
