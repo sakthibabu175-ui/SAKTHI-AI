@@ -5,109 +5,75 @@ import random
 import sqlite3
 
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import HTMLResponse
+from fastapi.responses import HTMLResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-
-# --------------------------------------------------
-# PROJECT PATHS
-# --------------------------------------------------
-
 BASE = Path(__file__).resolve().parent.parent
 
+
+def find_file(filename, folders):
+    for folder in folders:
+        path = folder / filename
+        if path.is_file():
+            return path
+    return None
+
+
 def find_folder(name):
-    possible_paths = [
+    for path in [
         BASE / "app" / name,
         BASE / "app" / "app" / name,
         BASE / name,
-    ]
-
-    for path in possible_paths:
+    ]:
         if path.is_dir():
             return path
-
-    raise FileNotFoundError(
-        f"Cannot find the {name} folder in the project."
-    )
+    return None
 
 
 STATIC = find_folder("static")
 TEMPLATES = find_folder("templates")
-DB = BASE / "sakthi.db"
 
+if STATIC is None:
+    raise RuntimeError("Static folder is missing")
 
-# --------------------------------------------------
-# APPLICATION
-# --------------------------------------------------
+app = FastAPI(title="SAKTHI AI")
 
-app = FastAPI(
-    title="SAKTHI AI | Programming and Placement Preparation",
-    version="3.0.0",
-    description="Free programming and placement preparation platform"
-)
+app.mount("/static", StaticFiles(directory=str(STATIC)), name="static")
 
-app.mount(
-    "/static",
-    StaticFiles(directory=str(STATIC)),
-    name="static"
-)
-
-
-# --------------------------------------------------
-# ORIGINAL DATA FILE LOADER
-# --------------------------------------------------
+DATA_FOLDERS = [
+    BASE,
+    STATIC,
+    BASE / "app",
+    BASE / "app" / "app",
+]
 
 def load_data(filename):
-    possible_paths = [
-        BASE / filename,
-        STATIC / filename,
-        BASE / "app" / filename,
-        BASE / "app" / "app" / filename,
-    ]
-
-    for file_path in possible_paths:
-        if file_path.is_file():
-            try:
-                with file_path.open("r", encoding="utf-8-sig") as file:
-                    data = json.load(file)
-
-                if isinstance(data, dict):
-                    for key in ("lessons", "questions", "data"):
-                        if isinstance(data.get(key), list):
-                            return data[key]
-
-                if isinstance(data, list):
-                    return data
-
-                raise ValueError(
-                    f"{filename} must contain a JSON list."
-                )
-
-            except json.JSONDecodeError as error:
-                raise ValueError(
-                    f"Invalid JSON in {file_path}: {error}"
-                ) from error
-
-    raise FileNotFoundError(
-        f"Original data file not found: {filename}"
-    )
+    path = find_file(filename, DATA_FOLDERS)
+    if path is None:
+        raise RuntimeError(f"Missing data file: {filename}")
+    with path.open("r", encoding="utf-8-sig") as file:
+        data = json.load(file)
+    if isinstance(data, dict):
+        for key in ("lessons", "questions", "data"):
+            if isinstance(data.get(key), list):
+                return data[key]
+    if not isinstance(data, list):
+        raise RuntimeError(f"Invalid data format: {filename}")
+    return data
 
 
-# Load your original question banks.
 LESSONS = load_data("lessons.json")
 CODING = load_data("coding_sheet.json")
 APTITUDE = load_data("aptitude.json")
 
+DB = BASE / "sakthi.db"
 
-# --------------------------------------------------
-# DATABASE
-# --------------------------------------------------
 
 def connect():
-    connection = sqlite3.connect(DB)
-    connection.row_factory = sqlite3.Row
-    return connection
+    db = sqlite3.connect(DB)
+    db.row_factory = sqlite3.Row
+    return db
 
 
 def init_db():
@@ -115,12 +81,11 @@ def init_db():
         db.execute("""
             CREATE TABLE IF NOT EXISTS completed_activities (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
-                activity_key TEXT NOT NULL UNIQUE,
+                activity_key TEXT UNIQUE NOT NULL,
                 activity_name TEXT NOT NULL,
                 completed_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
             )
         """)
-
         db.execute("""
             CREATE TABLE IF NOT EXISTS quiz_attempts (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -135,55 +100,47 @@ def init_db():
 init_db()
 
 
-# --------------------------------------------------
-# REQUEST MODEL
-# --------------------------------------------------
-
-class Answers(BaseModel):
+class QuizSubmission(BaseModel):
     answers: dict
     category: str = "All"
     level: str = "All"
 
 
-# --------------------------------------------------
-# WEB PAGES
-# --------------------------------------------------
+def html_file(*names):
+    folders = []
+    if TEMPLATES:
+        folders.append(TEMPLATES)
+    folders.extend([BASE, BASE / "app", BASE / "app" / "app"])
+
+    for name in names:
+        path = find_file(name, folders)
+        if path:
+            return HTMLResponse(path.read_text(encoding="utf-8-sig"))
+
+    raise HTTPException(404, "Page file not found")
+
 
 @app.get("/", response_class=HTMLResponse)
-def login_page():
-    file_path = TEMPLATES / "login.html"
+def home():
+    return html_file("login.html", "index.html")
 
-    if not file_path.is_file():
-        raise HTTPException(404, "Login page not found")
 
-    return file_path.read_text(encoding="utf-8")
+@app.get("/login", response_class=HTMLResponse)
+def login():
+    return html_file("login.html")
 
 
 @app.get("/dashboard", response_class=HTMLResponse)
 def dashboard():
-    file_path = TEMPLATES / "index.html"
+    return html_file("index.html")
 
-    if not file_path.is_file():
-        raise HTTPException(404, "Dashboard page not found")
-
-    return file_path.read_text(encoding="utf-8")
-
-
-# --------------------------------------------------
-# HEALTH AND DATA COUNTS
-# --------------------------------------------------
 
 @app.get("/health")
 @app.get("/api/health")
 def health():
     return {
         "status": "running",
-        "app": "SAKTHI AI",
-        "lessons": len(LESSONS),
-        "coding_questions": len(CODING),
-        "aptitude_questions": len(APTITUDE),
-        "static_folder_found": STATIC.is_dir(),
-        "templates_folder_found": TEMPLATES.is_dir()
+        "app": "SAKTHI AI"
     }
 
 
@@ -193,67 +150,22 @@ def status():
         "app": "SAKTHI AI",
         "status": "running",
         "static_folder_found": STATIC.is_dir(),
-        "templates_folder_found": TEMPLATES.is_dir(),
+        "templates_folder_found": TEMPLATES is not None,
         "lessons_loaded": len(LESSONS),
         "coding_questions_loaded": len(CODING),
-        "aptitude_questions_loaded": len(APTITUDE)
+        "aptitude_questions_loaded": len(APTITUDE),
+        "login_page_found": find_file(
+            "login.html",
+            [TEMPLATES, BASE, BASE / "app", BASE / "app" / "app"]
+            if TEMPLATES else [BASE, BASE / "app", BASE / "app" / "app"]
+        ) is not None
     }
 
-
-@app.get("/api/summary")
-def summary():
-    with connect() as db:
-        completed = db.execute(
-            "SELECT COUNT(*) AS n FROM completed_activities"
-        ).fetchone()["n"]
-
-        attempts = db.execute(
-            "SELECT COUNT(*) AS n FROM quiz_attempts"
-        ).fetchone()["n"]
-
-        scores = db.execute(
-            "SELECT score, total FROM quiz_attempts WHERE total > 0"
-        ).fetchall()
-
-    average = (
-        round(
-            sum(row["score"] / row["total"] * 100 for row in scores)
-            / len(scores),
-            1
-        )
-        if scores else 0
-    )
-
-    return {
-        "lessons": len(LESSONS),
-        "coding": len(CODING),
-        "aptitude": len(APTITUDE),
-        "completed": completed,
-        "attempts": attempts,
-        "average": average
-    }
-
-
-# --------------------------------------------------
-# LESSONS
-# --------------------------------------------------
 
 @app.get("/api/lessons")
 def get_lessons():
-    subjects = sorted({
-        item.get("subject", "General")
-        for item in LESSONS
-    })
+    return {"lessons": LESSONS}
 
-    return {
-        "subjects": subjects,
-        "lessons": LESSONS
-    }
-
-
-# --------------------------------------------------
-# CODING PRACTICE
-# --------------------------------------------------
 
 @app.get("/api/coding")
 def get_coding(topic: str = "All", search: str = ""):
@@ -261,60 +173,18 @@ def get_coding(topic: str = "All", search: str = ""):
 
     if topic != "All":
         questions = [
-            item for item in questions
-            if item.get("topic", "").lower() == topic.lower()
+            q for q in questions
+            if str(q.get("topic", "")).lower() == topic.lower()
         ]
 
     if search:
         questions = [
-            item for item in questions
-            if search.lower() in item.get("title", "").lower()
-            or search.lower() in item.get("topic", "").lower()
+            q for q in questions
+            if search.lower() in json.dumps(q, ensure_ascii=False).lower()
         ]
 
-    topics = sorted({
-        item.get("topic", "General")
-        for item in CODING
-    })
+    return {"questions": questions}
 
-    return {
-        "topics": topics,
-        "questions": questions
-    }
-
-
-@app.post("/api/coding/{qid}/complete")
-def complete_coding(qid: int):
-    question = next(
-        (
-            item for item in CODING
-            if item.get("id") == qid
-        ),
-        None
-    )
-
-    if question is None:
-        raise HTTPException(404, "Coding question not found")
-
-    with connect() as db:
-        db.execute(
-            """
-            INSERT OR IGNORE INTO completed_activities
-            (activity_key, activity_name)
-            VALUES (?, ?)
-            """,
-            (
-                f"coding:{qid}",
-                question.get("title", f"Question {qid}")
-            )
-        )
-
-    return {"ok": True, "message": "Activity completed"}
-
-
-# --------------------------------------------------
-# APTITUDE TESTS
-# --------------------------------------------------
 
 @app.get("/api/aptitude")
 def get_aptitude(
@@ -326,141 +196,116 @@ def get_aptitude(
 
     if category != "All":
         questions = [
-            item for item in questions
-            if item.get("category") == category
+            q for q in questions
+            if q.get("category") == category
         ]
 
     if level != "All":
         questions = [
-            item for item in questions
-            if item.get("level") == level
+            q for q in questions
+            if q.get("level", q.get("difficulty", "")) == level
         ]
 
     questions = list(questions)
     random.shuffle(questions)
     questions = questions[:max(1, min(limit, 40))]
 
-    public_questions = [
-        {
-            key: value
-            for key, value in item.items()
-            if key != "answer"
-        }
-        for item in questions
-    ]
-
-    return {"questions": public_questions}
+    return {
+        "questions": [
+            {k: v for k, v in q.items() if k != "answer"}
+            for q in questions
+        ]
+    }
 
 
 @app.post("/api/aptitude/submit")
-def submit_aptitude(payload: Answers):
-    selected = payload.answers
-
+def submit_quiz(payload: QuizSubmission):
     pool = [
-        item for item in APTITUDE
-        if (
-            payload.category == "All"
-            or item.get("category") == payload.category
-        )
+        q for q in APTITUDE
+        if (payload.category == "All" or q.get("category") == payload.category)
         and (
             payload.level == "All"
-            or item.get("level") == payload.level
+            or q.get("level", q.get("difficulty", "")) == payload.level
         )
     ]
 
+    selected = payload.answers
     answered = [
-        item for item in pool
-        if str(item.get("id")) in selected
+        q for q in pool
+        if str(q.get("id")) in selected
     ]
 
     if not answered:
-        raise HTTPException(400, "No quiz answers received")
+        raise HTTPException(400, "No answers submitted")
 
-    score = sum(
-        1 for item in answered
-        if (
-            type(selected[str(item["id"])]) is int
-            and selected[str(item["id"])] == item["answer"]
-        )
-    )
-
-    details = []
-
-    for item in answered:
-        answer = selected[str(item["id"])]
-        correct = (
-            type(answer) is int
-            and answer == item["answer"]
-        )
-
-        options = item.get("options", [])
-        correct_index = item.get("answer")
-
-        details.append({
-            "id": item.get("id"),
-            "question": item.get("question", ""),
-            "correct": correct,
-            "correct_answer": (
-                options[correct_index]
-                if isinstance(correct_index, int)
-                and 0 <= correct_index < len(options)
-                else ""
-            ),
-            "explanation": item.get("explanation", "")
-        })
+    score = 0
+    for q in answered:
+        answer = selected[str(q.get("id"))]
+        correct = q.get("answer")
+        if str(answer) == str(correct):
+            score += 1
 
     with connect() as db:
         db.execute(
-            """
-            INSERT INTO quiz_attempts(topic, score, total)
-            VALUES (?, ?, ?)
-            """,
-            (
-                payload.category + " / " + payload.level,
-                score,
-                len(answered)
-            )
+            "INSERT INTO quiz_attempts(topic, score, total) VALUES (?, ?, ?)",
+            (payload.category, score, len(answered))
         )
 
     return {
         "score": score,
         "total": len(answered),
-        "percentage": round(score / len(answered) * 100, 1),
-        "details": details
+        "percentage": round(score / len(answered) * 100, 1)
     }
 
 
-# --------------------------------------------------
-# PROGRESS
-# --------------------------------------------------
+@app.post("/api/coding/{qid}/complete")
+def complete_coding(qid: int):
+    question = next(
+        (q for q in CODING if str(q.get("id")) == str(qid)),
+        None
+    )
+
+    if question is None:
+        raise HTTPException(404, "Question not found")
+
+    with connect() as db:
+        db.execute(
+            """
+            INSERT OR IGNORE INTO completed_activities
+            (activity_key, activity_name)
+            VALUES (?, ?)
+            """,
+            (f"coding:{qid}", question.get("title", f"Question {qid}"))
+        )
+
+    return {"ok": True}
+
 
 @app.get("/api/progress")
-def get_progress():
+def progress():
     with connect() as db:
         completed = [
-            dict(row)
-            for row in db.execute(
-                """
-                SELECT activity_name, completed_at
-                FROM completed_activities
-                ORDER BY id DESC
-                """
+            dict(row) for row in db.execute(
+                "SELECT * FROM completed_activities ORDER BY id DESC"
             ).fetchall()
         ]
 
         attempts = [
-            dict(row)
-            for row in db.execute(
-                """
-                SELECT topic, score, total, attempted_at
-                FROM quiz_attempts
-                ORDER BY id DESC
-                LIMIT 10
-                """
+            dict(row) for row in db.execute(
+                "SELECT * FROM quiz_attempts ORDER BY id DESC LIMIT 10"
             ).fetchall()
         ]
 
     return {
         "completed": completed,
         "attempts": attempts
+    }
+
+
+@app.get("/api/summary")
+def summary():
+    return {
+        "lessons": len(LESSONS),
+        "coding": len(CODING),
+        "aptitude": len(APTITUDE)
     }
